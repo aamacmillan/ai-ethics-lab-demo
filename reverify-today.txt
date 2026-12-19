@@ -1,0 +1,63 @@
+PASS schema: copernicus-receipt/3
+PASS network: testnet (mainnet is refused)
+PASS schema-shape: receipt structure is well formed
+PASS genesis: API genesis matches pinned testnet genesis
+PASS identity-pin: receipt identity matches the pinned agent
+PASS fingerprint[0]: recomputed fingerprint matches
+PASS record-hashes[0]: kya_hash/policy_hash/agent_id/kya_token_id match registration
+PASS nft-name[0]: nft_name is CPRDEC{seq}
+PASS fingerprint[1]: recomputed fingerprint matches
+PASS record-hashes[1]: kya_hash/policy_hash/agent_id/kya_token_id match registration
+PASS nft-name[1]: nft_name is CPRDEC{seq}
+PASS fingerprint[2]: recomputed fingerprint matches
+PASS record-hashes[2]: kya_hash/policy_hash/agent_id/kya_token_id match registration
+PASS nft-name[2]: nft_name is CPRDEC{seq}
+PASS hash-chain: hash chain intact
+PASS unique-ids: tx ids and token ids are unique
+PASS signed-message-kya: signed_message recomputes from kind + fingerprint
+PASS signature-pubkey-kya: signature embeds the agent public key
+PASS signature-kya: signature confirmed by wallet-cli
+PASS signed-message-policy: signed_message recomputes from kind + fingerprint
+PASS signature-pubkey-policy: signature embeds the agent public key
+PASS signature-policy: signature confirmed by wallet-cli
+PASS signed-message-decision[0]: signed_message recomputes from kind + fingerprint
+PASS signature-pubkey-decision[0]: signature embeds the agent public key
+PASS signature-decision[0]: signature confirmed by wallet-cli
+PASS signed-message-decision[1]: signed_message recomputes from kind + fingerprint
+PASS signature-pubkey-decision[1]: signature embeds the agent public key
+PASS signature-decision[1]: signature confirmed by wallet-cli
+PASS signed-message-decision[2]: signed_message recomputes from kind + fingerprint
+PASS signature-pubkey-decision[2]: signature embeds the agent public key
+PASS signature-decision[2]: signature confirmed by wallet-cli
+INFO nft-creator[kya]: creator matches the agent key (informational; not consensus-authenticated)
+PASS nft-kya: media_hash matches; name matches
+INFO nft-creator[policy]: creator matches the agent key (informational; not consensus-authenticated)
+PASS nft-policy: media_hash matches; name matches
+INFO nft-creator[decision[0]]: creator matches the agent key (informational; not consensus-authenticated)
+PASS nft-decision[0]: media_hash matches; name matches
+INFO nft-creator[decision[1]]: creator matches the agent key (informational; not consensus-authenticated)
+PASS nft-decision[1]: media_hash matches; name matches
+INFO nft-creator[decision[2]]: creator matches the agent key (informational; not consensus-authenticated)
+PASS nft-decision[2]: media_hash matches; name matches
+INFO tx-input-owners[kya]: input owners: ['tmt1q8prmkux9v9hmszpy45tyu6mgl9c785evuwssx6v']
+PASS tx-kya: block_id matches; confirmations=2244; depth=2245 (min 3); main-chain at height 5185: yes; IssueNft output present; receiver is agent_address
+INFO tx-input-owners[policy]: input owners: ['tmt1qxu7zhxdcd0ww6hczfh8jt6wy5y5lsekyqnaksh9']
+PASS tx-policy: block_id matches; confirmations=2243; depth=2244 (min 3); main-chain at height 5186: yes; IssueNft output present; receiver is agent_address
+INFO tx-input-owners[decision[0]]: input owners: ['tmt1q9pup9xtf6c5yjt9jj2vpwswjre9ul573cg7trkp']
+PASS tx-decision[0]: block_id matches; confirmations=2242; depth=2243 (min 3); main-chain at height 5187: yes; IssueNft output present; receiver is agent_address
+INFO tx-input-owners[decision[1]]: input owners: ['tmt1qymq78sxnnmtpt9am6uajr4gkg094c7acuzcdeaw']
+PASS tx-decision[1]: block_id matches; confirmations=2240; depth=2241 (min 3); main-chain at height 5189: yes; IssueNft output present; receiver is agent_address
+INFO tx-input-owners[decision[2]]: input owners: ['tmt1q8d0f4thty0xd3rkmd0c56zmx0j6f0f3uves89fc']
+PASS tx-decision[2]: block_id matches; confirmations=2239; depth=2240 (min 3); main-chain at height 5190: yes; IssueNft output present; receiver is agent_address
+INFO merkle-kya: merkle_root=957827bcd00b8c716929845a2df2a44a8178aaa230938a4b2d7a337b2b4edac8; full SPV recomputation: not checked
+INFO merkle-policy: merkle_root=5c3cdc7a2d430b0663acec7a9db102151af3fdffdb618def1e513019ce5b0694; full SPV recomputation: not checked
+INFO merkle-decision[0]: merkle_root=a28070522386efa8a65a654b993cf08607174552bc5b18870a4b7da5f79a31f2; full SPV recomputation: not checked
+INFO merkle-decision[1]: merkle_root=1436198794319c4d58e65500d67116fcaf67820628556e44e9f061ca47f206ee; full SPV recomputation: not checked
+INFO merkle-decision[2]: merkle_root=6686cc2887e8dc3dd30d238f51eb9a12fbfb9bc4f287eb3b5887faabc6eee40d; full SPV recomputation: not checked
+PASS block-order: registration blocks precede decisions; decision heights non-decreasing
+PASS timestamps: ts non-decreasing and not after block time
+PASS private-registration: kya_hash and policy_hash recompute from private files
+PASS private-digests[0]: salted input/output digests recompute
+PASS private-digests[1]: salted input/output digests recompute
+PASS private-digests[2]: salted input/output digests recompute
+RESULT: ALL CHECKS PASSED

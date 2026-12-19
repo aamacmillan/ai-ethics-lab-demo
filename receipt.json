@@ -1,0 +1,88 @@
+{
+  "agent_address": "tmt1qy65tggvk5pyp6zctqt3y7mzqfyfrsdz7yg5rkqu",
+  "agent_public_key_address": "tpmt1qgqqywetwla5e0xhkav2a9y5pegmnwm7aeg39dzegphnc9g7tc8r4uv3cc8gcs",
+  "agent_public_key_hex": "00023b2b77fb4cbcd7b758ae94940e51b9bb7eee5112b459406f3c151e5e0e3af191",
+  "chain_start": "0000000000000000000000000000000000000000000000000000000000000000",
+  "created_at": "2026-12-16T08:29:44Z",
+  "decisions": [
+    {
+      "block_id": "9d6471048899bd711500e055b2098bcb79c05a20e2d9fbacb375d8d3a7b86343",
+      "fingerprint": "810a08a9d7d0d34e8134e423b7f7c2f4904f12500a2e953fbc47ac8438cd8bc4",
+      "nft_name": "CPRDEC0",
+      "record": {
+        "agent_id": "tmt1qy65tggvk5pyp6zctqt3y7mzqfyfrsdz7yg5rkqu",
+        "decision": "approve",
+        "input_digest": "7fe9d038027d363f7b72aeee1cd45c723b7ab8667209cd527b63505b33423c07",
+        "kya_hash": "bff61274f7b28c78ccd8bec553ef51f56dc89d617d0efe8c0afe180b60037d5f",
+        "kya_token_id": "tmltk1ydenq8racw9zlcatsr009vf7v94j5v664mslhtwak6rvfm3z2veszmn5ax",
+        "output_digest": "d5983da3e73bc03fccb2bbdfa38eb9733b4c6c30919b1b64b4d568714e0f92e4",
+        "policy_hash": "288119a0b12809069b9154844497ff457df1de45defdf2d2ba0a0c7d1ecf92fc",
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "seq": 0,
+        "ts": "2026-12-16T08:24:41Z"
+      },
+      "signature": "00023b2b77fb4cbcd7b758ae94940e51b9bb7eee5112b459406f3c151e5e0e3af19100a45ccb0f00651b10a5a585fd8e91182ae0e6a75fed94178cde18c5b7167fbe533b05776a2249ea9c915566cd227ccfcdd5a51d76554c27148fab32d5fa5fdf46",
+      "signed_message": "18f00d53a642a17095889a963892af3a576e4ba265aaf337105e49d860174a90",
+      "token_id": "tmltk19paczmkuz75ywzce46gv23jx50dwypewg0smvpxeg53ejuc2g9esxk3x0e",
+      "tx_id": "550c979937dd8ad6589f291c015278fe523f5aa2741416111530b253e9ccee8a"
+    },
+    {
+      "block_id": "ba65afa9d884e803248119a6e491b3039d253faa35e9d184898685cf2acafd93",
+      "fingerprint": "175b5dc3ca72fb71170dc5cfb5fc3cb90270b2139f442e7b5ed6379829daa2c0",
+      "nft_name": "CPRDEC1",
+      "record": {
+        "agent_id": "tmt1qy65tggvk5pyp6zctqt3y7mzqfyfrsdz7yg5rkqu",
+        "decision": "approve",
+        "input_digest": "37d661c360de0a4d1a294c2fd359f505dffe8232eedeb7d3bf369babb70d0d73",
+        "kya_hash": "bff61274f7b28c78ccd8bec553ef51f56dc89d617d0efe8c0afe180b60037d5f",
+        "kya_token_id": "tmltk1ydenq8racw9zlcatsr009vf7v94j5v664mslhtwak6rvfm3z2veszmn5ax",
+        "output_digest": "1b60994692f6abbe27c64e1cf8817352c9e775ce892b3b78de13ed9c3f85f2f3",
+        "policy_hash": "288119a0b12809069b9154844497ff457df1de45defdf2d2ba0a0c7d1ecf92fc",
+        "prev_hash": "810a08a9d7d0d34e8134e423b7f7c2f4904f12500a2e953fbc47ac8438cd8bc4",
+        "seq": 1,
+        "ts": "2026-12-16T08:27:26Z"
+      },
+      "signature": "00023b2b77fb4cbcd7b758ae94940e51b9bb7eee5112b459406f3c151e5e0e3af1910029a413964d4dd2c17a2b74e69243faed1568044fddb469c230071e02738a6e5da5758b5c44f9949b9c09a926117c01d9f8ddcdaaab6ad5896df1a1680183f230",
+      "signed_message": "a00c31240d4deccb54f0233add0a3d3eaa83137f55bca46a86cc0a677e14606b",
+      "token_id": "tmltk167c8h59xgta5q847hfghhr662tdc34st57ductz78arrlrqd29mqtjahkl",
+      "tx_id": "7f6287fe74a0fd16d0a469b565694816a59ee9b10413c900788696847af58ea9"
+    },
+    {
+      "block_id": "8f83636c4b00b710d0c93273f7d480a49e05518e755e0a1249463ca1ee9786ed",
+      "fingerprint": "9a1da975d709d5e26ceeb8c5ad9dfdc5342d036768e220518b8a3d7551579b10",
+      "nft_name": "CPRDEC2",
+      "record": {
+        "agent_id": "tmt1qy65tggvk5pyp6zctqt3y7mzqfyfrsdz7yg5rkqu",
+        "decision": "reject",
+        "input_digest": "e21845ac418fa471586422d5a8c6ea2a7f3768d58d484c636d223d032b6d4ac8",
+        "kya_hash": "bff61274f7b28c78ccd8bec553ef51f56dc89d617d0efe8c0afe180b60037d5f",
+        "kya_token_id": "tmltk1ydenq8racw9zlcatsr009vf7v94j5v664mslhtwak6rvfm3z2veszmn5ax",
+        "output_digest": "00a9f6c2bd5f1833b0e1bd374f8186718d637bf73b9e4c7a4d84ea13780e0432",
+        "policy_hash": "288119a0b12809069b9154844497ff457df1de45defdf2d2ba0a0c7d1ecf92fc",
+        "prev_hash": "175b5dc3ca72fb71170dc5cfb5fc3cb90270b2139f442e7b5ed6379829daa2c0",
+        "seq": 2,
+        "ts": "2026-12-16T08:28:12Z"
+      },
+      "signature": "00023b2b77fb4cbcd7b758ae94940e51b9bb7eee5112b459406f3c151e5e0e3af191008c84a4ee4c74326704c11a55309b82a301071ae24dc4d9ecd680651c60dbe80c3b586382380e78722094ef008931b1b3f52cfdddcd5b198dd0a7c5c4e7a982a8",
+      "signed_message": "5d78dc7b3c8e0562fc1bdaee84e0648d22c8fddb375bf52565f16c43f1d9bbbd",
+      "token_id": "tmltk1w0a5rf5qngjm9pn937gppkk80c78knajn6ex7gs7fxhd3q3m5dsq43u62j",
+      "tx_id": "11d50e02d4d85a651a8b9b5f542c832b035b96d3e35cd7ae2fb234811329d75c"
+    }
+  ],
+  "network": "testnet",
+  "registration": {
+    "kya_block_id": "9c87ca66aa6bcb67440b2c60b931669c987a510ee47d9d6d01d53a71eb12772b",
+    "kya_hash": "bff61274f7b28c78ccd8bec553ef51f56dc89d617d0efe8c0afe180b60037d5f",
+    "kya_signature": "00023b2b77fb4cbcd7b758ae94940e51b9bb7eee5112b459406f3c151e5e0e3af19100dab181d2180ed15760198630c59300fb760a18158d7e07da5de4b2cee3f743787606cf75b6043ed5ae8aa838173c04b09ec491a2cfb46b593793586b31406121",
+    "kya_signed_message": "975c06e24019b55c1a8b9d866dde92e82e4c855ca1d00aef19cc67cce2029534",
+    "kya_token_id": "tmltk1ydenq8racw9zlcatsr009vf7v94j5v664mslhtwak6rvfm3z2veszmn5ax",
+    "kya_tx_id": "3da457b49a2f08851c5bed88ac832259474d4123c0313bcff88c7379a7f3c267",
+    "policy_block_id": "06b59b999b1840e466ac9b60d3bba76ce164c34ce943876242aae1d5666b12da",
+    "policy_hash": "288119a0b12809069b9154844497ff457df1de45defdf2d2ba0a0c7d1ecf92fc",
+    "policy_signature": "00023b2b77fb4cbcd7b758ae94940e51b9bb7eee5112b459406f3c151e5e0e3af19100e1b6aa69deae814f44098fcdf7e4003241287b66ec7d844e1923fcb79593a80282cb451c853a8241d4c12c0fde49160460a5aafed8c128597447b935057f8c66",
+    "policy_signed_message": "8ff7377ced3ecb6a861832a0f79be60fdeb73644133c82940268f79ce9921865",
+    "policy_token_id": "tmltk168exmwja42e55pc5vrp53e6g0wpdgyff5cav74q234hyg70sleuqrwvuhz",
+    "policy_tx_id": "07d39bed3cc9b14f0413e44cdd9ff4f6b6e34437ae1679a884ad9a71f1f004d8"
+  },
+  "schema": "copernicus-receipt/3"
+}
