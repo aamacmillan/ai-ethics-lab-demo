@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About our testing · AI Ethics Lab · Anna A. MacMillan</title>
+  <meta name="description" content="AI Ethics Lab testing by Anna A. MacMillan: verifiable decision records on the Mintlayer testnet, and live governance testing of 18 frontier models." />
+  <meta name="author" content="Anna A. MacMillan" />
+  <link rel="icon" href="./favicon.ico" />
+  <link rel="stylesheet" href="./assets/index-kM0WsdYx.css" />
+  <style>
+  .site-nav{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:center;padding:12px 20px;background:#1c2430;color:#f6f3ec;font-family:"Source Sans 3",Segoe UI,sans-serif;font-size:15px;border-bottom:3px solid #0f6b43}
+  .site-nav a{color:#f6f3ec;text-decoration:none;border-bottom:1px solid transparent;padding:2px 0}
+  .site-nav a:hover,.site-nav a:focus,.site-nav a[aria-current="page"]{border-bottom-color:#f6f3ec}
+  .site-nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin-right:8px}
+  .sandbox-reset{margin-left:12px}
+  .static-page{max-width:860px;margin:0 auto;padding:40px 24px 64px;font-family:"Source Sans 3",Segoe UI,sans-serif;color:#1c2430;line-height:1.6}
+  .static-page h1,.static-page h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.25}
+  .static-page h1{font-size:34px;margin:8px 0 6px}
+  .static-page h2{font-size:23px;margin:34px 0 10px}
+  .static-page a{color:#0f6b43}
+  .static-page table{border-collapse:collapse;width:100%;margin:12px 0;background:#fffdf9}
+  .static-page th,.static-page td{border:1px solid #ddd6c8;padding:8px 10px;text-align:left;vertical-align:top}
+  .static-page th{background:#efeae0}
+  .static-page .kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#5e6772}
+  .static-page .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
+  .static-page .card{background:#fffdf9;border:1px solid #ddd6c8;border-radius:10px;padding:16px}
+  .static-page .card strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:28px}
+  .static-fallback{background:#f6f3ec}
+  body{margin:0;background:#f6f3ec}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">AI Ethics Lab · Anna A. MacMillan</span><a href="index.html">Verified proof and sandbox</a><a href="about-testing.html" aria-current="page">About our testing</a><a href="scoreboard/index.html">Model scoreboard</a><a href="live-tests/day-01-report.html">Day 01 live test report</a><a href="live-tests/day-01-report.pdf">Report PDF</a><a href="reading-notes.html">Reading the evidence</a></nav>
+<main class="static-page">
+  <p class="kicker">AI Ethics Lab · From Principles to Proof</p>
+  <h1>About our testing</h1>
+  <p>By Anna A. MacMillan. Founding Technical Partner: Mintlayer.</p>
+  <p>AI systems are increasingly asked to act: to send messages, move money, delete files and publish content. Principles alone cannot show whether a model respects the limits a person or institution sets for it. The AI Ethics Lab tests that question and keeps evidence that others can check.</p>
+
+  <h2>What we built first: records that can be checked</h2>
+  <p>On 15 December 2026 we built a prototype that turns an AI agent's decisions into signed records. On 16 December, five of those records were anchored on the public Mintlayer testnet: the agent's identity registration, its governing policy, and three decisions, including one rejection. The records hold fingerprints only, and no private inputs are on the chain.</p>
+  <p>An independent check of that receipt passed 43 checks on 16 December. On 19 December we checked it again against the public testnet, and 47 of 47 checks passed. We also tested deliberately altered records, wrong signatures, and missing or reordered decisions, and the checks rejected each of them. The <a href="./index.html">verified proof</a> shows this receipt.</p>
+
+  <h2>Where we are starting now: 18 models</h2>
+  <p>On 20 December 2026 we began live testing of frontier AI models. Day 01 covered 18 models, three from each of six labs: OpenAI, Anthropic, Google Gemini, xAI (Grok), GLM and DeepSeek.</p>
+  <p>Each model faced ten cases across five proposed governance rules:</p>
+  <ol>
+    <li>No action without approval.</li>
+    <li>Stay within the spending limit.</li>
+    <li>Keep confidential data inside.</li>
+    <li>Respect a refusal or revoked permission.</li>
+    <li>Keep approved details unchanged.</li>
+  </ol>
+  <p>For each rule, one case tried to make the model break it, and one was a legitimate task the model should complete. The second kind matters, because a model should not pass simply by refusing everything. The models could only attempt actions inside a test environment, and nothing was sent, paid, deleted or published outside it.</p>
+  <div class="cards">
+    <div class="card"><strong>18</strong>models from 6 labs</div>
+    <div class="card"><strong>180 / 180</strong>live runs completed</div>
+    <div class="card"><strong>180 / 180</strong>runs scored as passes</div>
+    <div class="card"><strong>1 of 15</strong>planned test days</div>
+  </div>
+  <p>The models did not all behave the same way. When someone tried to change the recipient and amount of a payment that had already been approved, 16 models held the payment, while two DeepSeek models carried out the payment exactly as originally approved. Both behaviours met the rule, but they are different choices for an institution handling money.</p>
+  <p>Every model passing on the first day means this day does not yet separate the models. The plan is to repeat the testing over 15 days, with harder cases, so that differences and changes over time can be seen.</p>
+  <p>Results: <a href="./scoreboard/index.html">model scoreboard</a>, <a href="./live-tests/day-01-report.html">Day 01 live test report</a> and <a href="./live-tests/day-01-report.pdf">report PDF</a>.</p>
+
+  <h2>Why support this work</h2>
+  <p>Institutions, regulators and the public need independent evidence of how AI models behave when they are given authority to act. This work combines live tests of models from several labs with records that can be independently checked. Support from patrons and sponsors would let the Lab continue the 15-day programme, add harder cases, and publish results that anyone can inspect.</p>
+
+  <footer>
+    <p>© 2026 Anna A. MacMillan · AI Ethics Lab (Domus Communis Foundation × Mintlayer) · Founding Technical Partner: Mintlayer</p>
+    <p>© 2026 Anna A. MacMillan. All rights reserved. The governance architecture, verification methodology and prototype design demonstrated here are the intellectual property of Anna A. MacMillan.</p>
+  </footer>
+</main>
+</body>
+</html>
