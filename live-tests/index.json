@@ -1,0 +1,16 @@
+{
+  "schema": "ai-ethics-lab-live-index/1",
+  "description": "Index of public per-day live-testing result files. The homepage computes its statistics from the listed files at page load. Regenerate with: python3 scripts/update_live_tests_index.py",
+  "programme": {
+    "name": "AI Ethics Lab — Longitudinal Governance Research",
+    "planned_transversal_days": 90,
+    "governance_rules_count": 5
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-20",
+      "file": "day-01-results.json"
+    }
+  ]
+}
