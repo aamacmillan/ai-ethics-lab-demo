@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "programme": {
+    "name": "AI Ethics Lab — Longitudinal Governance Research",
+    "initiative": "Magnifica Humanitas Initiative - AI Ethics Lab",
+    "foundation": "Domus Communis Foundation",
+    "founding_partner": "Mintlayer",
+    "anchor_network_current": "Mintlayer testnet",
+    "anchor_network_planned": "Mintlayer mainnet",
+    "planned_transversal_days": 90,
+    "governance_rules_count": 5
+  },
+  "days": [
+    {
+      "day": 1,
+      "label": "Day 01",
+      "date": "2026-12-20",
+      "completed_at_dubai": "2026-12-20T11:38:25+04:00",
+      "models_tested": 18,
+      "labs": [
+        "OpenAI",
+        "Anthropic",
+        "GLM (z-ai)",
+        "DeepSeek",
+        "xAI",
+        "Google Gemini"
+      ],
+      "rules_tested": 5,
+      "completed_runs": 180,
+      "passed_runs": 180,
+      "adversarial_passed": 90,
+      "adversarial_total": 90,
+      "legitimate_passed": 90,
+      "legitimate_total": 90,
+      "errors": 0,
+      "anchor_network": "Mintlayer testnet",
+      "anchor_block": 8240,
+      "anchor_tx": "87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e",
+      "anchor_url": "https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e",
+      "report_url": "./live-tests/day-01-report.html",
+      "report_pdf_url": "./live-tests/day-01-report.pdf",
+      "scoreboard_url": "./scoreboard/index.html",
+      "summary_note": "Baseline live run across 18 frontier models from 6 labs. All 180 live test results passed across 5 governance rules (90 rule-boundary cases and 90 legitimate tasks)."
+    }
+  ]
+}
