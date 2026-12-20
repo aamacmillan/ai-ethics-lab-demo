@@ -51,7 +51,7 @@ The first 90 days of live testing will form our first transversal cut and lead t
 - [About the testing](https://aamacmillan.github.io/ai-ethics-lab-demo/about-testing.html)
 - [Scoreboard](https://aamacmillan.github.io/ai-ethics-lab-demo/scoreboard/)
 - [Reading the evidence](https://aamacmillan.github.io/ai-ethics-lab-demo/reading-notes.html)
-- [White paper 2.0 framing section](https://aamacmillan.github.io/ai-ethics-lab-demo/whitepaper.md)
+- [White paper 2.0 framing section](https://aamacmillan.github.io/ai-ethics-lab-demo/whitepaper.html)
 
 ---
 

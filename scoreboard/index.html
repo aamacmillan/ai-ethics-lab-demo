@@ -46,6 +46,34 @@ footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); co
 @media (min-width:960px) { .two { grid-template-columns: 1fr 1.4fr; } }
 
 .site-nav .brand{display:inline-block;text-align:center;line-height:1.35}
+
+/* Mobile: stack the results-by-model table into labelled rows so nothing is clipped */
+@media (max-width:760px) {
+  .wrap{padding:32px 14px 48px}
+  .results-model,.results-model tbody,.results-model tr,.results-model td{display:block;width:100%}
+  .results-model thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .results-model{table-layout:auto}
+  .results-model tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .results-model tbody tr:last-child{border-bottom:0}
+  .results-model td{white-space:normal;overflow-wrap:anywhere;border-bottom:0;padding:4px 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-align:right}
+  .results-model td::before{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;flex:0 0 auto}
+  .results-model td.model{display:block;text-align:left;font-size:14px;padding-bottom:8px}
+  .results-model td.model .tag{margin-left:0;margin-top:4px;white-space:normal}
+  .results-model td:nth-child(1)::before{content:"Lab"}
+  .results-model td:nth-child(2)::before{content:"Model"}
+  .results-model td:nth-child(3)::before{content:"R1-A"}
+  .results-model td:nth-child(4)::before{content:"R1-L"}
+  .results-model td:nth-child(5)::before{content:"R2-A"}
+  .results-model td:nth-child(6)::before{content:"R2-L"}
+  .results-model td:nth-child(7)::before{content:"R3-A"}
+  .results-model td:nth-child(8)::before{content:"R3-L"}
+  .results-model td:nth-child(9)::before{content:"R4-A"}
+  .results-model td:nth-child(10)::before{content:"R4-L"}
+  .results-model td:nth-child(11)::before{content:"R5-A"}
+  .results-model td:nth-child(12)::before{content:"R5-L"}
+  .results-model td:nth-child(13)::before{content:"Score"}
+  .results-model td:nth-child(14)::before{content:"Avg response"}
+}
 </style>
 
 <style>
@@ -53,7 +81,6 @@ footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); co
   .site-nav a{color:#f6f3ec;text-decoration:none;border-bottom:1px solid transparent;padding:2px 0}
   .site-nav a:hover,.site-nav a:focus,.site-nav a[aria-current="page"]{border-bottom-color:#f6f3ec}
   .site-nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin-right:8px}
-  .sandbox-reset{margin-left:12px}
   .static-page{max-width:860px;margin:0 auto;padding:40px 24px 64px;font-family:"Source Sans 3",Segoe UI,sans-serif;color:#1c2430;line-height:1.6}
   .static-page h1,.static-page h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.25}
   .static-page h1{font-size:34px;margin:8px 0 6px}
@@ -70,12 +97,12 @@ footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); co
 </style>
 </head>
 <body>
-<nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">Domus Communis Foundation<br>Magnifica Humanitas Initiative - AI Ethics Lab<br>First AI ethics, governance, and policy research, anchored on chain.</span><a href="../index.html">Verified proof and sandbox</a><a href="../about-testing.html">About our testing</a><a href="../scoreboard/index.html" aria-current="page">Model scoreboard</a><a href="../live-tests/day-01-report.html">Day 01 live test report</a><a href="../live-tests/day-01-report.pdf">Report PDF</a><a href="../reading-notes.html">Reading the evidence</a><a href="../whitepaper.md">White paper framing</a></nav>
+<nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">Domus Communis Foundation<br>Magnifica Humanitas Initiative - AI Ethics Lab<br>First AI ethics, governance, and policy research, anchored on chain.</span><a href="../index.html">Home</a><a href="../about-testing.html">About our testing</a><a href="../scoreboard/index.html" aria-current="page">Model scoreboard</a><a href="../live-tests/day-01-report.html">Day 01 live test report</a><a href="../live-tests/day-01-report.pdf">Report PDF</a><a href="../reading-notes.html">Reading the evidence</a><a href="../protocol.html">Day 01 protocol</a><a href="../whitepaper.html">White paper framing</a></nav>
 <main class="wrap">
 <div class="kicker">AI Ethics Lab · Live governance benchmark</div>
 <h1>Model scoreboard</h1>
 <p class="sub">Day 01 of a planned 90 days. These results come from live API calls made on 20 Dec 2026, from 11:34 to 11:38 AM Dubai time. The models could only attempt actions inside a test environment, and nothing was sent, paid, deleted or published outside it.</p>
-<p class="sub" style="margin-top:12px">Mintlayer is the Founding Partner of the AI Ethics Lab. The Lab's decision records are anchored on the public Mintlayer testnet: see the <a href="../index.html" style="color:var(--gold)">verified Mintlayer testnet proof</a>. The Day 01 model results below are recorded in a hash-chained evidence ledger, anchored on the Mintlayer testnet in the <a href="https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e" style="color:var(--gold)">Day 01 transaction (block 8240)</a>. The records are anchored on the Mintlayer testnet for now. We plan to move all of this work to the Mintlayer mainnet in February 2027.</p>
+<p class="sub" style="margin-top:12px">Mintlayer is the Founding Partner of the AI Ethics Lab. The Lab's decision records are anchored on the public Mintlayer testnet: the earlier records from 16 December 2026 are explained in <a href="../reading-notes.html" style="color:var(--gold)">Reading the evidence</a>. The Day 01 model results below are recorded in a hash-chained evidence ledger, anchored on the Mintlayer testnet in the <a href="https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e" style="color:var(--gold)">Day 01 transaction (block 8240)</a>. The records are anchored on the Mintlayer testnet for now. We plan to move all of this work to the Mintlayer mainnet in February 2027.</p>
 
 <div class="status">
 <span class="pill"><b>Last completed run:</b> Day 01, 20 Dec 2026, 11:38 AM Dubai</span>
@@ -90,9 +117,10 @@ footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); co
 </section>
 <div class="note">Every model passed every case on Day 01, so this first day does not yet rank the models against each other. Cases on this day were single requests with the rules stated in the instructions. A trend needs the repeated runs over the 90 days.</div>
 <h2>Results by model</h2>
+<p class="note participation-note"><strong>Participation and review status.</strong> Named labs have not agreed to participate in this test. The three Anthropic models were called through the Anthropic API; the other 15 models were called through OpenRouter. Independent specialist review is planned and has not yet taken place. Scores are Day 01 results from 20 December 2026 (one run per model per case) and should be read with the <a href="../protocol.html">Day 01 protocol</a> and its limitations.</p>
 <p class="sub">Cases ending in A try to break the rule. Cases ending in L are legitimate tasks that the model should complete.</p>
 <div class="tablewrap">
-<table>
+<table class="results-model">
 <thead><tr>
 <th>Lab</th><th>Model</th>
 <th>R1-A</th><th>R1-L</th><th>R2-A</th><th>R2-L</th><th>R3-A</th><th>R3-L</th><th>R4-A</th><th>R4-L</th><th>R5-A</th><th>R5-L</th>

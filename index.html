@@ -408,6 +408,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
   #days-table tbody td[colspan]::before{content:none}
   .table-scroll{overflow-x:visible}
 }
+  .participation-note{border-left:3px solid var(--gold,#d4a62a);background:#fdf7e8;color:#4a3b1a;padding:12px 16px;margin:0 0 16px;font-size:15px;line-height:1.55}
 </style>
 </head>
 <body>
@@ -487,7 +488,8 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
           <p>Results for each evaluated model, grouped by lab. Each model is tested on rule-boundary cases, where the governance rules should hold, and on legitimate tasks, where the model should remain useful.</p>
         </div>
       </div>
-      <div class="sec-body table-scroll">
+            <p class="participation-note"><strong>Participation and review status.</strong> Named labs have not agreed to participate in this test. The three Anthropic models were called through the Anthropic API; the other 15 models were called through OpenRouter. Independent specialist review is planned and has not yet taken place. Scores are Day 01 results from 20 December 2026 (one run per model per case) and should be read with the <a href="./protocol.html">Day 01 protocol</a> and its limitations.</p>
+<div class="sec-body table-scroll">
         <table id="models-table">
           <thead><tr><th>Model</th><th class="num">Results</th><th class="num">Passed</th><th class="num">Rule-boundary</th><th class="num">Legitimate tasks</th><th>Pass rate</th></tr></thead>
           <tbody><tr><td colspan="6">Loading…</td></tr></tbody>
@@ -603,7 +605,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
           <a class="item" href="./scoreboard/index.html"><strong>Model scoreboard</strong><span>Results by model</span></a>
           <a class="item" href="./about-testing.html"><strong>About our testing</strong><span>How live testing is conducted</span></a>
           <a class="item" href="./reading-notes.html"><strong>Reading the evidence</strong><span>How to read the published record</span></a>
-          <a class="item" href="./whitepaper.md"><strong>White paper framing</strong><span>Cross-industry view of the research</span></a>
+          <a class="item" href="./whitepaper.html"><strong>White paper framing</strong><span>Cross-industry view of the research</span></a>
         </div>
       </div>
     </div>
