@@ -12,7 +12,7 @@ The AI Ethics Lab takes its moral foundation from the encyclical letter *Magnifi
 
 These principles are stated at the level of the human person and society. They do not, by themselves, say how a principle applies to a particular decision made by an AI system in a particular field. The encyclical asks that responsibility for AI be clearly defined at every stage and that decisions can be accounted for, monitored, challenged and remedied (no. 105). It also calls for deeper scientific research together with moral discernment (no. 98).
 
-The Lab is the operational translation layer that makes the principles of *Magnifica Humanitas* actionable. It translates them into rules that can be applied and tested in each industry, and it studies over time how AI models follow those rules. Its research records are anchored on the Mintlayer testnet for now, and all of this work will move to the Mintlayer mainnet soon.
+The Lab is the operational translation layer that makes the principles of *Magnifica Humanitas* actionable. It translates them into rules that can be applied and tested in each industry, and it studies over time how AI models follow those rules. Its research records are anchored on the Mintlayer testnet for now, and we plan to move all of this work to the Mintlayer mainnet in February 2027.
 
 ### Human dignity in practice
 
@@ -43,15 +43,26 @@ These rules express, in operational terms, human authority and responsibility, a
 
 ### A multi-layer stakeholder solution
 
-Translating the principles for each industry depends on the multi-layer stakeholder architecture of the Magnifica Humanitas Initiative. Its five tiers connect different kinds of knowledge and responsibility:
+Translating the principles for each industry depends on the multi-layer stakeholder architecture of the Magnifica Humanitas Initiative. Its seven tiers connect different kinds of knowledge and responsibility:
 
-- **Patrons**, who carry moral and institutional standing.
-- **Guardians**: national governments, regulators and public institutions.
-- **Builders**: companies that develop AI applications and infrastructure.
-- **Connectors**: researchers, academics and domain experts working where AI meets specific sectors, including healthcare, education, food security and finance.
+- **Stewards**: faith leaders and academia.
+- **Guardians**: governments and regulators.
+- **Investors**: Those who allocate capital decide which systems scale, and which questions get asked.
+- **Builders**: technology developers and infrastructure owners.
+- **Connectors**: researchers and domain experts working where AI meets specific sectors, including healthcare, education, food security and finance.
 - **Voices**: regional facilitators and the people directly affected by AI in daily life, including patients, farmers, workers and families.
-
+- **Communities**: We work with interfaith communities around the world, because representation matters.
 Sector specialists and the communities affected bring the knowledge of how a principle is lived in each industry. The Lab turns that shared understanding into governance rules, tests how AI models follow them, and returns the evidence to the governance process so that the rules can be improved.
+
+### Capital as Governance
+
+At the COMECE presentation of *Magnifica Humanitas* in Brussels on 14 October 2026, Anna A. MacMillan said: "what gets funded gets built. We can't discuss ethical technologies, we can't discuss ethical AI without discussing the way these technologies get investment, and we need to start from there."
+
+Funding decisions shape which AI systems are developed, whose needs are prioritised and which innovations have the opportunity to reach scale. In this sense, the allocation of capital can function as a layer of governance, even when it is not recognised as one. It can influence the moral direction of the systems that get built, before those systems are reviewed by regulators or experienced by the communities they affect.
+
+This question is connected to the universal destination of goods, which *Magnifica Humanitas* names among its criteria in paragraph 96. The encyclical treats algorithms, platforms, infrastructure and data as goods meant for everyone (no. 67). If funding decisions shape which technologies are built and who benefits from them, those decisions also bear on whether these goods serve everyone.
+
+The Lab will examine this as a research question rather than present it as a settled conclusion. As part of its independent oversight, the Lab will ask how funding choices relate to the governance rules that AI systems follow, and whether the moral principles of *Magnifica Humanitas* are reflected in what is funded and built.
 
 ### Boundary
 

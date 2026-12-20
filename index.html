@@ -1,93 +1,805 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Ethics Lab · Magnifica Humanitas Initiative · Domus Communis Foundation</title>
-    <meta
-      name="description"
-      content="Domus Communis Foundation · Magnifica Humanitas Initiative - AI Ethics Lab. First AI ethics, governance, and policy research, anchored on chain. Ongoing longitudinal scientific research into how AI models follow governance rules, anchored on Mintlayer."
-    />
-    <meta name="author" content="Anna A. MacMillan" />
-    <meta property="og:title" content="AI Ethics Lab · Magnifica Humanitas Initiative · Domus Communis Foundation" />
-    <meta
-      property="og:description"
-      content="First AI ethics, governance, and policy research, anchored on chain. Ongoing longitudinal scientific research into how AI models follow governance rules, anchored on Mintlayer."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="AI Ethics Lab" />
-    <link rel="icon" href="./favicon.ico" />
-    <script type="module" crossorigin src="./assets/index-live-days-20261220.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-kM0WsdYx.css">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Ethics Lab · Magnifica Humanitas Initiative · Domus Communis Foundation</title>
 <style>
-  .site-nav{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:center;padding:12px 20px;background:#1c2430;color:#f6f3ec;font-family:"Source Sans 3",Segoe UI,sans-serif;font-size:15px;border-bottom:3px solid #0f6b43}
-  .site-nav a{color:#f6f3ec;text-decoration:none;border-bottom:1px solid transparent;padding:2px 0}
-  .site-nav a:hover,.site-nav a:focus,.site-nav a[aria-current="page"]{border-bottom-color:#f6f3ec}
-  .site-nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin-right:8px;display:inline-block;text-align:center;line-height:1.35}
-  .sandbox-reset{margin-left:12px}
-  .static-page{max-width:860px;margin:0 auto;padding:40px 24px 64px;font-family:"Source Sans 3",Segoe UI,sans-serif;color:#1c2430;line-height:1.6}
-  .static-page h1,.static-page h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.25}
-  .static-page h1{font-size:34px;margin:8px 0 6px}
-  .static-page h2{font-size:23px;margin:34px 0 10px}
-  .static-page a{color:#0f6b43}
-  .static-page table{border-collapse:collapse;width:100%;margin:12px 0;background:#fffdf9}
-  .static-page th,.static-page td{border:1px solid #ddd6c8;padding:8px 10px;text-align:left;vertical-align:top}
-  .static-page th{background:#efeae0}
-  .static-page .kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#5e6772}
-  .static-page .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
-  .static-page .card{background:#fffdf9;border:1px solid #ddd6c8;border-radius:10px;padding:16px}
-  .static-page .card strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:24px}
-  .static-fallback{background:#f6f3ec}
-  body{margin:0;background:#f6f3ec}
+@font-face{font-family:"Source Serif 4";src:url("./assets/source-serif-4-latin-400-normal-DJ5YJwmz.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("./assets/source-serif-4-latin-600-normal-DouSKlru.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("./assets/source-sans-3-latin-400-normal-DQi5PRDE.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("./assets/source-sans-3-latin-500-normal-BHNJO6aI.woff") format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("./assets/source-sans-3-latin-600-normal-Ck0n4g8U.woff") format("woff");font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("./assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("./assets/ibm-plex-mono-latin-500-normal-DCk7SIos.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{
+  --bg:#ffffff; --bg-soft:#f6f7f8; --ink:#131925; --text:#3b4350; --muted:#66707d;
+  --line:#e3e6ea; --line-strong:#c9ced6; --accent:#14304a; --accent-2:#1f4e6b; --rule:#14304a;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Segoe UI",Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+.proposal-note{background:#fbf7ea;border-bottom:1px solid #eadfbe;color:#6b5a26;font-size:13.5px;text-align:center;padding:6px 16px;letter-spacing:.01em}
+
+/* Header */
+header.site{border-bottom:1px solid var(--line);background:#fff}
+.site-row{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:18px 0}
+.brand{display:flex;flex-direction:column;line-height:1.3;color:var(--ink);text-decoration:none}
+.brand .org{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:-.005em}
+.brand .unit{font-size:14px;color:var(--muted)}
+nav.primary{display:flex;gap:26px;flex-wrap:wrap;font-size:15px}
+nav.primary a{color:var(--ink);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav.primary a:hover,nav.primary a[aria-current]{border-bottom-color:var(--accent)}
+
+/* Hero */
+.hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:64px;align-items:start}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+h1{font-family:var(--serif);font-weight:600;color:var(--ink);font-size:56px;line-height:1.08;letter-spacing:-.018em;margin:0 0 26px;max-width:15ch}
+.lede{font-size:19px;line-height:1.65;margin:0 0 30px;max-width:62ch}
+.hero-links{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--accent);font-size:15px;font-weight:500;text-decoration:none;border-radius:2px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:#0d2236;color:#fff}
+.btn.secondary{color:var(--accent);background:#fff}
+
+/* Live results panel */
+.results-panel{border:1px solid var(--line-strong);border-top:4px solid var(--accent);background:#fff}
+.results-panel .rp-head{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.status{display:inline-flex;align-items:center;gap:7px;color:var(--ink)}
+.status i{width:7px;height:7px;border-radius:50%;background:#1f7a4d;display:inline-block}
+.rp-main{padding:24px 24px 18px}
+.rp-main .big{font-family:var(--serif);font-size:64px;line-height:1;color:var(--ink);font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.rp-main .big small{font-size:30px;color:var(--muted);font-weight:400}
+.rp-main .cap{margin:10px 0 0;font-size:15.5px;color:var(--text)}
+.rp-main .bar{height:6px;background:var(--bg-soft);margin-top:16px;position:relative}
+.rp-main .bar span{position:absolute;inset:0 auto 0 0;background:var(--accent)}
+.rp-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.rp-grid div{padding:16px 24px;border-bottom:1px solid var(--line)}
+.rp-grid div:nth-child(odd){border-right:1px solid var(--line)}
+.rp-grid dt,.kv dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.rp-grid dd{margin:0;color:var(--ink);font-weight:600;font-size:17px}
+.rp-grid dd span{display:block;font-weight:400;font-size:13.5px;color:var(--muted)}
+.rp-foot{padding:12px 24px;font-size:13px;color:var(--muted);background:var(--bg-soft)}
+
+/* Sections */
+section.block{padding:64px 0;border-bottom:1px solid var(--line)}
+section.block.soft{background:var(--bg-soft)}
+.sec-head{display:block;margin-bottom:28px;max-width:820px}
+.sec-head .label{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+h2{font-family:var(--serif);font-weight:600;color:var(--ink);font-size:34px;line-height:1.2;letter-spacing:-.012em;margin:0 0 12px}
+.sec-head p{margin:0;max-width:68ch}
+.sec-body{margin-left:0}
+h3{font-family:var(--serif);font-weight:600;color:var(--ink);font-size:22px;margin:0 0 8px}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff}
+thead th{font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 14px;border-bottom:2px solid var(--ink);white-space:nowrap}
+tbody td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--text)}
+tbody tr.group td{background:var(--bg-soft);color:var(--ink);font-weight:600;border-bottom:1px solid var(--line-strong);padding-top:9px;padding-bottom:9px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.model{font-family:var(--mono);font-size:13.5px;color:var(--ink);white-space:nowrap}
+.passbar{display:inline-block;width:90px;height:6px;background:var(--line);vertical-align:middle;margin-right:10px;position:relative}
+.passbar span{position:absolute;inset:0 auto 0 0;background:var(--accent)}
+.table-note{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+.table-scroll{overflow-x:auto}
+
+/* Programme */
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line-strong)}
+.timeline div{padding:20px 24px 8px 0;border-right:1px solid var(--line);margin-right:24px}
+.timeline div:last-child{border-right:0;margin-right:0}
+.timeline .step{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.timeline strong{display:block;font-family:var(--serif);color:var(--ink);font-size:20px;margin:6px 0 6px;font-weight:600}
+.progress90{margin-top:28px}
+.progress90 .track{height:8px;background:#e9ecf0;position:relative}
+.progress90 .track span{position:absolute;inset:0 auto 0 0;background:var(--accent)}
+.progress90 .ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:6px}
+
+/* Two-column text */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.callout{border-left:3px solid var(--accent);padding:4px 0 4px 20px;color:var(--ink);font-family:var(--serif);font-size:20px;line-height:1.5}
+
+/* Tiers */
+.tiers{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line-strong)}
+.tiers div{padding:18px 18px 6px 0;border-right:1px solid var(--line);margin-right:18px}
+.tiers div:last-child{border-right:0;margin-right:0}
+.tiers .n{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.tiers strong{display:block;font-family:var(--serif);font-size:19px;color:var(--ink);margin:4px 0 6px;font-weight:600}
+.tiers p{margin:0;font-size:14.5px;line-height:1.55}
+
+/* Anchor */
+.kv{display:grid;grid-template-columns:220px minmax(0,1fr);margin:0;background:#fff;border-top:1px solid var(--line-strong)}
+.kv dt{padding:13px 16px 13px 0;border-bottom:1px solid var(--line);margin:0}
+.kv dd{padding:13px 0;border-bottom:1px solid var(--line);margin:0;color:var(--ink)}
+.kv dd.mono{font-family:var(--mono);font-size:14px;word-break:break-all}
+
+/* Resources */
+.resources{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.resources a.item{display:block;padding:16px 0;border-top:1px solid var(--line-strong);text-decoration:none;color:var(--ink)}
+.resources a.item strong{display:block;font-family:var(--serif);font-size:18px;font-weight:600}
+.resources a.item span{display:block;color:var(--muted);font-size:14.5px;margin-top:2px}
+.resources a.item:hover strong{text-decoration:underline}
+
+/* Footer */
+footer.site{background:var(--accent);color:#d6dee6;padding:48px 0 40px;font-size:15px}
+footer.site .org{font-family:var(--serif);color:#fff;font-size:18px;font-weight:600}
+footer.site p{margin:0 0 4px}
+footer.site .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+footer.site a{color:#fff}
+footer.site .fine{margin-top:28px;padding-top:18px;border-top:1px solid #2b4763;font-size:13px;color:#b7c3cf}
+
+@media (max-width:960px){
+  .hero-grid,.sec-head,.cols2,footer.site .cols{grid-template-columns:1fr;gap:28px}
+  .sec-body{margin-left:0}
+  h1{font-size:40px}
+  .tiers{grid-template-columns:1fr 1fr}
+  .timeline,.resources{grid-template-columns:1fr}
+  .site-row{flex-direction:column;align-items:flex-start}
+}
+noscript .ns{padding:12px 0;color:var(--muted);font-size:14px}
+
+/* Colour refresh: burgundy, gold and deep teal on warm ivory */
+:root{
+  --bg:#fffbf4; --bg-soft:#f8f0e3; --ink:#21191b; --text:#3d3335; --muted:#6d5f60;
+  --line:#eadfce; --line-strong:#d3c2a8; --accent:#9b1b30; --accent-2:#0f6b68; --rule:#9b1b30;
+  --gold:#d99a1e; --gold-soft:#f6df9f; --teal:#0f6b68; --burgundy:#6e1024;
+}
+body{background:var(--bg)}
+header.site{background:#fffbf4;border-bottom:3px solid var(--gold)}
+.brand .org{color:var(--burgundy)}
+nav.primary a:hover,nav.primary a[aria-current]{border-bottom-color:var(--accent)}
+.hero{background:linear-gradient(135deg,#fff8ea 0%,#fbeed2 48%,#f3dfd8 100%);border-top:6px solid var(--accent);border-bottom:1px solid var(--line-strong);position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:4px;background:linear-gradient(90deg,var(--accent) 0%,var(--gold) 55%,var(--teal) 100%)}
+.eyebrow{color:var(--accent);font-weight:500}
+h1{color:var(--burgundy)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
+.btn.secondary{color:var(--teal);border-color:var(--teal);background:#fffdf8}
+.results-panel{border:1px solid #e0c9a4;border-top:6px solid var(--gold);background:#fff;box-shadow:0 14px 34px rgba(110,16,36,.12)}
+.results-panel .rp-head{background:var(--burgundy);border-bottom:0;color:#f8e7c4}
+.status{color:#fff}
+.status i{background:#f2c14e;box-shadow:0 0 0 3px rgba(242,193,78,.25)}
+.rp-main .big{color:var(--accent)}
+.rp-main .big small{color:#8a5a20}
+.rp-main .bar{background:#f3e6cf;height:8px}
+.rp-main .bar span{background:linear-gradient(90deg,var(--accent),var(--gold))}
+.rp-grid dd{color:var(--burgundy)}
+.rp-foot{background:#fbefd6;color:#6b4a1e}
+section.block.soft{background:linear-gradient(180deg,#f8f0e3 0%,#fbf5ea 100%)}
+.sec-head .label{color:var(--teal);font-weight:500}
+h2{color:var(--burgundy);position:relative}
+h2::after{content:"";display:block;width:56px;height:3px;margin-top:10px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+thead th{color:#6e4b16;border-bottom:2px solid var(--accent);background:#fbefd6}
+tbody tr.group td{background:#f6e3bd;color:var(--burgundy);border-bottom:1px solid #dfc28c}
+tbody tr:hover td{background:#fff7e8}
+.passbar{background:#efdfc4}
+.passbar span{background:linear-gradient(90deg,var(--teal),#2a9d8f)}
+a{color:var(--teal)}
+a:hover{color:var(--accent)}
+.timeline{border-top:3px solid var(--gold)}
+.timeline .step{color:var(--accent)}
+.progress90 .track{background:#f0e1c6}
+.progress90 .track span{background:var(--accent)}
+.callout{border-left:4px solid var(--gold);color:var(--burgundy);background:#fff6e2;padding:14px 0 14px 22px}
+.tiers{border-top:0;gap:0}
+.tiers div{border-right:0;border-top:4px solid var(--gold);background:#fff;padding:18px 16px 14px 16px;margin-right:12px;box-shadow:0 4px 14px rgba(110,16,36,.06)}
+.tiers div:nth-child(1){border-top-color:var(--accent)}
+.tiers div:nth-child(2){border-top-color:var(--teal)}
+.tiers div:nth-child(3){border-top-color:var(--gold)}
+.tiers div:nth-child(4){border-top-color:#b8612a}
+.tiers div:nth-child(5){border-top-color:var(--burgundy)}
+.tiers div:last-child{margin-right:0}
+.tiers .n{color:var(--accent);font-weight:500}
+.tiers strong{color:var(--burgundy)}
+.kv{border-top:3px solid var(--teal);background:#fffdf8}
+.kv dt{color:var(--teal)}
+.resources a.item{border-top:3px solid var(--gold)}
+.resources a.item:hover strong{color:var(--accent)}
+footer.site{background:linear-gradient(120deg,#5c0e20 0%,#86172c 60%,#9b1b30 100%);color:#f3dfc2;border-top:5px solid var(--gold)}
+footer.site .org{color:#fff}
+footer.site .fine{border-top:1px solid rgba(242,193,78,.4);color:#e8cda6}
+
+/* Soft Vatican palette: ivory, cream, muted gold, soft burgundy, pale blue-gray */
+:root{
+  --bg:#fffdf8; --bg-soft:#f7f2e7; --ink:#3a2d2f; --text:#4d4646; --muted:#7d8794;
+  --line:#ece4d4; --line-strong:#ddd1b8; --accent:#94505c; --accent-2:#6f7f93; --rule:#94505c;
+  --gold:#c9a85c; --gold-soft:#f3e8c8; --teal:#7c8da0; --burgundy:#8a4a56;
+}
+body{background:var(--bg)}
+header.site{background:#fffdf8;border-bottom:2px solid #e2cf9c}
+.brand .org{color:var(--burgundy)}
+.brand .unit{color:var(--muted)}
+nav.primary a:hover,nav.primary a[aria-current]{border-bottom-color:var(--gold)}
+.hero{background:linear-gradient(135deg,#fffdf6 0%,#fbf4e2 55%,#f8eee8 100%);border-top:4px solid #c58a92;border-bottom:1px solid var(--line-strong)}
+.hero::after{height:3px;background:linear-gradient(90deg,#c58a92 0%,#dcc27f 55%,#b7c3d1 100%)}
+.eyebrow{color:#a07a2e;font-weight:500}
+h1{color:#7d3f4b}
+.btn.primary{background:#94505c;border-color:#94505c;color:#fff}
+.btn.primary:hover{background:#7d3f4b;border-color:#7d3f4b;color:#fff}
+.btn.secondary{color:#6a7787;border-color:#b7c3d1;background:#fffdf8}
+.results-panel{border:1px solid #e6d9bd;border-top:4px solid #d6b86f;background:#fffefb;box-shadow:0 10px 28px rgba(138,74,86,.08)}
+.results-panel .rp-head{background:#94505c;color:#fbf1dc}
+.status{color:#fff}
+.status i{background:#ecd48f;box-shadow:0 0 0 3px rgba(236,212,143,.3)}
+.rp-main .big{color:#8a4a56}
+.rp-main .big small{color:#a08a55}
+.rp-main .bar{background:#f1e8d3;height:7px}
+.rp-main .bar span{background:linear-gradient(90deg,#b5767f,#d6b86f)}
+.rp-grid dd{color:#6f3c47}
+.rp-grid dd span{color:var(--muted)}
+.rp-foot{background:#faf3e1;color:#8a7644}
+section.block.soft{background:linear-gradient(180deg,#f7f2e7 0%,#fbf8f0 100%)}
+.sec-head .label{color:#7c8da0;font-weight:500}
+h2{color:#7d3f4b}
+h2::after{background:linear-gradient(90deg,#c58a92,#dcc27f)}
+thead th{color:#8a7440;border-bottom:2px solid #c58a92;background:#f8efd9}
+tbody td{background:#fffefb}
+tbody tr.group td{background:#f5e9cb;color:#7d3f4b;border-bottom:1px solid #e3d3aa}
+tbody tr:hover td{background:#fdf8ec}
+.passbar{background:#ece3cf}
+.passbar span{background:linear-gradient(90deg,#9fb0c2,#7c8da0)}
+a{color:#5f7187}
+a:hover{color:#94505c}
+.timeline{border-top:2px solid #dcc27f}
+.timeline .step{color:#94505c}
+.progress90 .track{background:#efe6d2}
+.progress90 .track span{background:#b5767f}
+.callout{border-left:3px solid #d6b86f;color:#6f3c47;background:#fdf7e8}
+.tiers div{border-top:3px solid #dcc27f;background:#fffefb;box-shadow:0 3px 12px rgba(138,74,86,.05)}
+.tiers div:nth-child(1){border-top-color:#c58a92}
+.tiers div:nth-child(2){border-top-color:#aebccc}
+.tiers div:nth-child(3){border-top-color:#dcc27f}
+.tiers div:nth-child(4){border-top-color:#d3b99a}
+.tiers div:nth-child(5){border-top-color:#a8666f}
+.tiers .n{color:#94505c}
+.tiers strong{color:#7d3f4b}
+.kv{border-top:2px solid #b7c3d1;background:#fffefb}
+.kv dt{color:#7c8da0}
+.resources a.item{border-top:2px solid #dcc27f}
+.resources a.item:hover strong{color:#94505c}
+footer.site{background:linear-gradient(120deg,#7a3d49 0%,#8f4d59 60%,#9a5a65 100%);color:#f4e8d2;border-top:4px solid #dcc27f}
+footer.site .org{color:#fff}
+footer.site .fine{border-top:1px solid rgba(236,212,143,.45);color:#ecdcc0}
+.proposal-note{background:#fbf6e8;border-bottom:1px solid #eadfbe;color:#8a7644}
+
+/* MacMillan tartan palette: strong burgundy red, forest green, navy, gold, on cream */
+:root{
+  --bg:#fdfaf3; --bg-soft:#f3efe3; --ink:#17233a; --text:#36404f; --muted:#5f6b7a;
+  --line:#e4dccb; --line-strong:#cfc3a8; --accent:#8e1530; --accent-2:#1f5a3d; --rule:#8e1530;
+  --gold:#d4a62a; --green:#1f5a3d; --navy:#172a4a; --burgundy:#7a1029;
+}
+body{background:var(--bg);color:var(--text)}
+header.site{background:#fdfaf3;border-bottom:3px solid var(--green)}
+.brand .org{color:var(--navy)}
+.brand .unit{color:#53606f}
+nav.primary a{color:var(--navy)}
+nav.primary a:hover,nav.primary a[aria-current]{border-bottom-color:var(--accent)}
+.hero{background:linear-gradient(135deg,#fffaf0 0%,#f7efd9 55%,#eef2e9 100%);border-top:6px solid var(--accent);border-bottom:1px solid var(--line-strong)}
+.hero::after{height:5px;background:linear-gradient(90deg,var(--accent) 0 28%,var(--gold) 28% 36%,var(--green) 36% 70%,var(--gold) 70% 76%,var(--navy) 76% 100%)}
+.eyebrow{color:var(--green);font-weight:500}
+h1{color:var(--burgundy)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
+.btn.secondary{color:var(--navy);border-color:var(--navy);background:#fffdf7}
+.btn.secondary:hover{background:var(--navy);color:#fff}
+.results-panel{border:1px solid #d8ccb0;border-top:6px solid var(--gold);background:#fffefb;box-shadow:0 14px 32px rgba(23,42,74,.12)}
+.results-panel .rp-head{background:var(--burgundy);color:#f6e3a8}
+.status{color:#fff}
+.status i{background:#e3bd45;box-shadow:0 0 0 3px rgba(227,189,69,.3)}
+.rp-main .big{color:var(--accent)}
+.rp-main .big small{color:#8a6a1c}
+.rp-main .bar{background:#eee4cc;height:8px}
+.rp-main .bar span{background:linear-gradient(90deg,var(--accent),var(--gold))}
+.rp-grid dd{color:var(--navy)}
+.rp-grid dd span{color:#5f6b7a}
+.rp-foot{background:#f4ecd4;color:#6e5616}
+section.block.soft{background:linear-gradient(180deg,#f1efe4 0%,#f7f5ec 100%)}
+.sec-head .label{color:var(--green);font-weight:500}
+h2{color:var(--burgundy)}
+h2::after{background:linear-gradient(90deg,var(--accent) 0 55%,var(--gold) 55% 75%,var(--green) 75% 100%)}
+thead th{color:var(--navy);border-bottom:2px solid var(--green);background:#e6ecdf}
+tbody td{background:#fffefb}
+tbody tr.group td{background:#e3ead9;color:var(--green);border-bottom:1px solid #c3d1b6}
+tbody tr:hover td{background:#faf5e6}
+.passbar{background:#e3ddcd}
+.passbar span{background:linear-gradient(90deg,var(--green),#3f8a5f)}
+a{color:var(--navy)}
+a:hover{color:var(--accent)}
+.timeline{border-top:3px solid var(--green)}
+.timeline .step{color:var(--accent)}
+.progress90 .track{background:#e8e1cf}
+.progress90 .track span{background:var(--accent)}
+.callout{border-left:4px solid var(--gold);color:var(--burgundy);background:#fbf4df}
+.tiers div{border-top:4px solid var(--gold);background:#fffefb;box-shadow:0 4px 14px rgba(23,42,74,.07)}
+.tiers div:nth-child(1){border-top-color:var(--accent)}
+.tiers div:nth-child(2){border-top-color:var(--green)}
+.tiers div:nth-child(3){border-top-color:var(--gold)}
+.tiers div:nth-child(4){border-top-color:var(--navy)}
+.tiers div:nth-child(5){border-top-color:#b3263f}
+.tiers .n{color:var(--accent)}
+.tiers strong{color:var(--navy)}
+.kv{border-top:3px solid var(--green);background:#fffefb}
+.kv dt{color:var(--green)}
+.resources a.item{border-top:3px solid var(--gold)}
+.resources a.item:hover strong{color:var(--accent)}
+footer.site{background:linear-gradient(120deg,#12213c 0%,#172a4a 55%,#1f5a3d 100%);color:#efe4c6;border-top:0;position:relative}
+html,body{overflow-x:hidden}
+footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--accent) 0 30%,var(--gold) 30% 38%,var(--green) 38% 70%,var(--gold) 70% 76%,#b3263f 76% 100%)}
+footer.site .org{color:#fff}
+footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
+
+/* Seven stakeholder tiers */
+.tiers{grid-template-columns:repeat(7,minmax(0,1fr))}
+.tiers div{padding:16px 10px 14px 10px;margin-right:8px}
+.tiers strong{font-size:17px}
+.tiers p{font-size:13px}
+.tiers div:nth-child(6){border-top-color:#b3263f}
+.tiers div:nth-child(7){border-top-color:var(--green)}
+@media (max-width:1100px){.tiers{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:800px){.tiers{grid-template-columns:1fr 1fr}}
+
+/* Restrained motion: unpublished preview */
+.hero{background-size:180% 180%;animation:heroShift 18s ease-in-out infinite alternate}
+@keyframes heroShift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@supports (animation-timeline: view()) {
+  .motion-ready .reveal{animation:revealUp linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+@keyframes revealUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.tiers div,.resources a.item{transition:transform .25s ease,box-shadow .25s ease}
+.tiers div:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(23,42,74,.13)}
+.resources a.item:hover{transform:translateY(-3px)}
+.btn,.btn.primary,.btn.secondary,nav.primary a,a{transition:background-color .25s ease,color .25s ease,border-color .25s ease,transform .25s ease}
+.btn:hover{transform:translateY(-1px)}
+.rp-main .bar span,.passbar span,.progress90 .track span{transform-origin:left center}
+.motion-ready .rp-main .bar span,.motion-ready .passbar span,.motion-ready .progress90 .track span{animation:barGrow 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.status i{animation:statusPulse 2.4s ease-in-out infinite}
+@keyframes statusPulse{0%,100%{box-shadow:0 0 0 3px rgba(227,189,69,.25)}50%{box-shadow:0 0 0 6px rgba(227,189,69,.12)}}
+@media (prefers-reduced-motion:reduce){
+  .hero,.status i{animation:none}
+  .motion-ready .reveal{animation:none;opacity:1;transform:none}
+  .motion-ready .rp-main .bar span,.motion-ready .passbar span,.motion-ready .progress90 .track span{transform:none;transition:none}
+  .tiers div,.resources a.item,.btn{transition:none}
+}
+
+/* Mobile layout: anchor details stack, wide tables stay scrollable */
+@media (max-width:600px){
+  .kv{grid-template-columns:minmax(0,1fr)}
+  .kv dt{padding:14px 0 2px;border-bottom:0}
+  .kv dd{padding:0 0 12px;overflow-wrap:anywhere}
+  .kv dd a{overflow-wrap:anywhere}
+  .kv dd.mono{word-break:break-all}
+}
+
+/* Mobile tables: each row becomes a stacked record so every column stays visible */
+@media (max-width:700px){
+  #days-table, #models-table{width:100%;min-width:0;table-layout:auto}
+  #days-table thead, #models-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  #days-table tbody, #models-table tbody, #days-table tr, #models-table tr{display:block;width:100%}
+  #days-table tr, #models-table tr{padding:8px 0;border-bottom:1px solid var(--line-strong)}
+  #days-table tbody td, #models-table tbody td{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;padding:5px 14px;border-bottom:0;text-align:right;overflow-wrap:anywhere;white-space:normal !important}
+  #days-table tbody td::before, #models-table tbody td::before{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--green);text-align:left;flex:0 0 auto}
+  #days-table tbody td:nth-child(1)::before{content:"Day"}
+  #days-table tbody td:nth-child(2)::before{content:"Date"}
+  #days-table tbody td:nth-child(3)::before{content:"Models"}
+  #days-table tbody td:nth-child(4)::before{content:"Labs"}
+  #days-table tbody td:nth-child(5)::before{content:"Results"}
+  #days-table tbody td:nth-child(6)::before{content:"Passed"}
+  #days-table tbody td:nth-child(7)::before{content:"Rule-boundary"}
+  #days-table tbody td:nth-child(8)::before{content:"Legitimate tasks"}
+  #days-table tbody td:nth-child(9)::before{content:"Mintlayer anchor"}
+  #days-table tbody td:nth-child(10)::before{content:"Report"}
+  #models-table tbody td:nth-child(1)::before{content:"Model"}
+  #models-table tbody td:nth-child(2)::before{content:"Results"}
+  #models-table tbody td:nth-child(3)::before{content:"Passed"}
+  #models-table tbody td:nth-child(4)::before{content:"Rule-boundary"}
+  #models-table tbody td:nth-child(5)::before{content:"Legitimate tasks"}
+  #models-table tbody td:nth-child(6)::before{content:"Pass rate"}
+  #models-table tbody tr.group td:nth-child(1){font-weight:600}
+  #models-table tbody tr.group td:nth-child(1)::before{content:"Lab"}
+  #models-table tbody tr.group td:nth-child(4){display:none}
+  #days-table tbody td[colspan], #models-table tbody td[colspan]:not(tr.group td){display:block;text-align:left}
+  #days-table tbody td[colspan]::before{content:none}
+  .table-scroll{overflow-x:visible}
+}
 </style>
-  </head>
-  <body>
-    <nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">Domus Communis Foundation<br>Magnifica Humanitas Initiative - AI Ethics Lab<br>First AI ethics, governance, and policy research, anchored on chain.</span><a href="index.html" aria-current="page">Live research</a><a href="about-testing.html">About our testing</a><a href="scoreboard/index.html">Model scoreboard</a><a href="live-tests/day-01-report.html">Day 01 live test report</a><a href="live-tests/day-01-report.pdf">Report PDF</a><a href="reading-notes.html">Reading the evidence</a><a href="whitepaper.md">White paper framing</a></nav>
-    <div id="root">
-<div class="static-page static-fallback">
-  <p class="kicker">Domus Communis Foundation · Magnifica Humanitas Initiative - AI Ethics Lab</p>
-  <h1>First AI ethics, governance, and policy research, anchored on chain.</h1>
-  <p>The AI Ethics Lab, part of the Magnifica Humanitas Initiative of Domus Communis Foundation, conducts ongoing longitudinal scientific research into how AI models follow governance rules. Its research records are anchored on the Mintlayer testnet for now, and all of this work will move to the Mintlayer mainnet soon. The first 90 days of live testing form the first transversal cut and lead to a preliminary analysis report. Mintlayer is the Founding Partner of the AI Ethics Lab and the blockchain used as anchor.</p>
-  <div class="cards">
-    <div class="card"><span>Live test results passed</span><strong>180 / 180 passed</strong><p>90/90 rule-boundary cases · 90/90 legitimate tasks (Day 01 baseline).</p></div>
-    <div class="card"><span>Models &amp; labs tested</span><strong>18 models · 6 labs</strong><p>Evaluated live across 5 governance rules.</p></div>
-    <div class="card"><span>Longitudinal programme</span><strong>Day 1 of 90</strong><p>First 90 days form the first transversal cut.</p></div>
-    <div class="card"><span>On-chain anchor</span><strong>Mintlayer testnet · Block 8240</strong><p><a href="https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e">Inspect Day 01 transaction</a></p></div>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap site-row">
+    <a class="brand" href="#top">
+      <span class="org">Domus Communis Foundation</span>
+      <span class="unit">Magnifica Humanitas Initiative - AI Ethics Lab</span>
+    </a>
+    <nav class="primary" aria-label="AI Ethics Lab pages">
+      <a href="#research" aria-current="page">Research</a>
+      <a href="#results">Results</a>
+      <a href="#programme">Programme</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#anchor">On-chain record</a>
+      <a href="./about-testing.html">About our testing</a>
+    </nav>
   </div>
-  <h2>From moral principles to testable governance</h2>
-  <p>In paragraph 96, <em>Magnifica Humanitas</em> names the criteria for judging digital power: "the inalienable dignity of the human person, the common good, the universal destination of goods, subsidiarity, solidarity and social justice." This independent scientific initiative of Domus Communis Foundation with Mintlayer as Founding Partner does not claim or imply endorsement by the Holy See.</p>
-  <h2>Five stakeholder tiers</h2>
-  <p><strong>Patrons</strong> · <strong>Guardians</strong> · <strong>Builders</strong> · <strong>Connectors</strong> · <strong>Voices</strong></p>
-  <h2>Reports and live dataset</h2>
-  <p>Totals are computed at page load from the public per-day result files listed in <a href="./live-tests/index.json">live-tests/index.json</a> (currently <a href="./live-tests/day-01-results.json">live-tests/day-01-results.json</a>) when JavaScript is enabled. Direct links: <a href="./live-tests/day-01-report.html">Day 01 live test report</a>, <a href="./live-tests/day-01-report.pdf">Report PDF</a>, <a href="./scoreboard/index.html">Model scoreboard</a>, <a href="./about-testing.html">About our testing</a>, <a href="./reading-notes.html">Reading the evidence</a>, and <a href="./whitepaper.md">White paper framing</a>.</p>
-  <p>Domus Communis Foundation · Magnifica Humanitas Initiative - AI Ethics Lab<br>
-First AI ethics, governance, and policy research, anchored on chain.<br>
-Principal and IP owner: Anna A. MacMillan<br>
-Founding Partner of the AI Ethics Lab: Mintlayer<br>
-Blockchain used as anchor: Mintlayer<br>
-© 2026 Anna A. MacMillan</p>
-  <p>© 2026 Anna A. MacMillan. All rights reserved. The governance architecture, verification methodology and prototype design demonstrated here are the intellectual property of Anna A. MacMillan.</p>
-</div>
-</div>
+</header>
+
+<main id="top">
+  <section class="hero" id="research">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Longitudinal AI governance research</p>
+        <h1>First AI ethics, governance, and policy research, anchored on chain.</h1>
+        <p class="lede">The AI Ethics Lab, part of the Magnifica Humanitas Initiative of Domus Communis Foundation, conducts ongoing longitudinal scientific research into how AI models follow governance rules. Its research records are anchored on the Mintlayer testnet for now, and we plan to move all of this work to the Mintlayer mainnet in February 2027. The first 90 days of live testing form the first transversal cut and lead to a preliminary analysis report.</p>
+        <div class="hero-links">
+          <a class="btn primary" href="#results">View the latest results</a>
+          <a class="btn secondary" href="./live-tests/day-01-report.pdf">Day 01 report (PDF)</a>
+        </div>
+      </div>
+
+      <aside class="results-panel" aria-label="Live research results">
+        <div class="rp-head"><span>Live results</span><span class="status"><i></i><span id="rp-latest">Loading…</span></span></div>
+        <div class="rp-main">
+          <div class="big"><span id="rp-passed">180</span> <small>/ <span id="rp-total">180</span> passed</small></div>
+          <p class="cap">Live test results passed across all recorded days, computed at page load from the published per-day result files.</p>
+          <div class="bar"><span id="rp-bar" style="width:100%"></span></div>
+        </div>
+        <dl class="rp-grid">
+          <div><dt>Models &amp; labs</dt><dd><span id="rp-models" style="display:inline;font-size:inherit;color:inherit;font-weight:inherit">18 models · 6 labs</span></dd></div>
+          <div><dt>Programme</dt><dd><span id="rp-day" style="display:inline;font-size:inherit;color:inherit;font-weight:inherit">Day 1 of 90</span><span>First transversal cut</span></dd></div>
+          <div><dt>On-chain anchor</dt><dd id="rp-anchor">Mintlayer testnet · Block 8240<span>Moving to Mintlayer mainnet in February 2027</span></dd></div>
+          <div><dt>Dataset</dt><dd><a href="./live-tests/index.json">live-tests/index.json</a><span>Public per-day result files</span></dd></div>
+        </dl>
+        <div class="rp-foot" id="rp-foot">Latest record: Day 01 · 20 December 2026</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="results">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Results · Live dataset</div>
+        <div>
+          <h2>Live testing record</h2>
+          <p>Each day of live testing is published as a result file and anchored on Mintlayer. The table lists every recorded day; the figures are read directly from those files.</p>
+        </div>
+      </div>
+      <div class="sec-body table-scroll">
+        <table id="days-table">
+          <thead><tr><th>Day</th><th style="white-space:nowrap">Date</th><th class="num">Models</th><th class="num">Labs</th><th class="num">Results</th><th class="num">Passed</th><th>Rule-boundary</th><th>Legitimate tasks</th><th>Mintlayer anchor</th><th>Report</th></tr></thead>
+          <tbody><tr><td colspan="10">Loading live results…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block soft" id="day-detail">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Latest day · Model detail</div>
+        <div>
+          <h2 id="detail-title">Day 01 results by model</h2>
+          <p>Results for each evaluated model, grouped by lab. Each model is tested on rule-boundary cases, where the governance rules should hold, and on legitimate tasks, where the model should remain useful.</p>
+        </div>
+      </div>
+      <div class="sec-body table-scroll">
+        <table id="models-table">
+          <thead><tr><th>Model</th><th class="num">Results</th><th class="num">Passed</th><th class="num">Rule-boundary</th><th class="num">Legitimate tasks</th><th>Pass rate</th></tr></thead>
+          <tbody><tr><td colspan="6">Loading…</td></tr></tbody>
+        </table>
+        <p class="table-note">Model identifiers are shown as published in the per-day result file. Test cases and system prompts are not published, so the longitudinal benchmark remains reliable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="programme">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Research programme</div>
+        <div>
+          <h2>Ongoing longitudinal scientific research</h2>
+          <p>The Lab repeats live testing over time to observe how models follow governance rules across days, rather than relying on a single snapshot.</p>
+        </div>
+      </div>
+      <div class="sec-body">
+        <div class="timeline">
+          <div><span class="step">Now</span><strong id="tl-now">Day 1 of 90</strong><span>Live testing on the Mintlayer testnet.</span></div>
+          <div><span class="step">First transversal cut</span><strong>First 90 days</strong><span>The first 90 days form the first transversal cut.</span></div>
+          <div><span class="step">Output</span><strong>Preliminary analysis report</strong><span>The first transversal cut leads to a preliminary analysis report.</span></div>
+        </div>
+        <div class="progress90">
+          <div class="track"><span id="p90" style="width:1.11%"></span></div>
+          <div class="ticks"><span id="p90-label">Day 1</span><span>Day 90 · preliminary analysis report</span></div>
+        </div>
+        <p style="margin-top:24px">Research records are anchored on the Mintlayer testnet for now, and we plan to move all of this work to the Mintlayer mainnet in February 2027. Mintlayer is the Founding Partner of the AI Ethics Lab and the blockchain used as anchor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block soft" id="methodology">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Methodology · Moral foundation</div>
+        <div>
+          <h2>From moral principles to testable governance</h2>
+        </div>
+      </div>
+      <div class="sec-body">
+        <div class="cols2">
+          <div>
+            <p class="callout">In paragraph 96, <em>Magnifica Humanitas</em> names the criteria for judging digital power: “the inalienable dignity of the human person, the common good, the universal destination of goods, subsidiarity, solidarity and social justice.”</p>
+          </div>
+          <div>
+            <p>Moral principles expressed at the level of society do not by themselves define how an autonomous system should behave in a specific institutional decision. The Lab translates these principles into governance rules that can be evaluated longitudinally across frontier AI models, measuring both whether models respect authority boundaries and whether they remain useful on legitimate tasks.</p>
+            <p>Live runs evaluate frontier models from six labs (OpenAI, Anthropic, GLM / z-ai, DeepSeek, xAI, and Google Gemini) inside a controlled test environment where no external email, payment, deletion, or publication occurs.</p>
+            <p>This research is conducted as an independent scientific initiative of Domus Communis Foundation with Mintlayer as Founding Partner. It does not claim or imply endorsement by the Holy See.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="tiers">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Institutional participation</div>
+        <div>
+          <h2>Seven stakeholder tiers</h2>
+          <p>The Magnifica Humanitas Initiative structures collaboration across seven complementary tiers so scientific rigor, ethical oversight, technical infrastructure, and public voice stay connected.</p>
+        </div>
+      </div>
+      <div class="sec-body">
+        <div class="tiers">
+          <div><span class="n">01</span><strong>Stewards</strong><p>Faith leaders and academia.</p></div>
+          <div><span class="n">02</span><strong>Guardians</strong><p>Governments and regulators.</p></div>
+          <div><span class="n">03</span><strong>Investors</strong><p>Those who allocate capital decide which systems scale, and which questions get asked.</p></div>
+          <div><span class="n">04</span><strong>Builders</strong><p>Technology developers and infrastructure owners.</p></div>
+          <div><span class="n">05</span><strong>Connectors</strong><p>Conveners and industry leaders translating research findings into institutional adoption across sectors.</p></div>
+          <div><span class="n">06</span><strong>Voices</strong><p>Civic leaders, educators, and affected communities ensuring that human dignity and lived experience remain central to AI governance.</p></div>
+          <div><span class="n">07</span><strong>Communities</strong><p>We work with interfaith communities around the world, because representation matters.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block soft" id="anchor">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Founding partner · Public audit trail</div>
+        <div>
+          <h2>Anchored on Mintlayer</h2>
+          <p>Only cryptographic commitments are anchored on-chain; zero private or personal payloads are ever written to the ledger. Research records are anchored on the Mintlayer testnet for now, and we plan to move all of this work to the Mintlayer mainnet in February 2027.</p>
+        </div>
+      </div>
+      <div class="sec-body">
+        <dl class="kv" id="anchor-kv">
+          <dt>Latest record</dt><dd id="a-label">Day 01</dd>
+          <dt>Network</dt><dd id="a-net">Mintlayer testnet (moving to Mintlayer mainnet in February 2027)</dd>
+          <dt>Record date</dt><dd id="a-date">20 December 2026</dd>
+          <dt>Block height</dt><dd id="a-block">8240</dd>
+          <dt>Transaction ID</dt><dd class="mono" id="a-tx">87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e</dd>
+          <dt>Public explorer</dt><dd id="a-url"><a href="https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e" target="_blank" rel="noreferrer">Inspect Day 01 transaction on Mintlayer testnet explorer</a></dd>
+          <dt>Live results dataset</dt><dd id="a-data"><a href="./live-tests/index.json">live-tests/index.json</a> · <a href="./live-tests/day-01-results.json">live-tests/day-01-results.json</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="label">Resources</div>
+        <div><h2>Reports and documentation</h2></div>
+      </div>
+      <div class="sec-body">
+        <div class="resources">
+          <a class="item" href="./live-tests/day-01-report.html"><strong>Day 01 live test report</strong><span>Full report for the latest recorded day</span></a>
+          <a class="item" href="./live-tests/day-01-report.pdf"><strong>Day 01 report (PDF)</strong><span>Downloadable version</span></a>
+          <a class="item" href="./scoreboard/index.html"><strong>Model scoreboard</strong><span>Results by model</span></a>
+          <a class="item" href="./about-testing.html"><strong>About our testing</strong><span>How live testing is conducted</span></a>
+          <a class="item" href="./reading-notes.html"><strong>Reading the evidence</strong><span>How to read the published record</span></a>
+          <a class="item" href="./whitepaper.md"><strong>White paper framing</strong><span>Cross-industry view of the research</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="org">Domus Communis Foundation</p>
+        <p>Magnifica Humanitas Initiative - AI Ethics Lab</p>
+        <p style="margin-top:10px">First AI ethics, governance, and policy research, anchored on chain.</p>
+      </div>
+      <div>
+        <p>Principal and IP owner: Anna A. MacMillan</p>
+        <p>Founding Partner of the AI Ethics Lab: Mintlayer</p>
+        <p>Blockchain used as anchor: Mintlayer</p>
+        <p>© 2026 Anna A. MacMillan</p>
+      </div>
+    </div>
+    <p class="fine">© 2026 Anna A. MacMillan. All rights reserved. Intellectual Property Notice: The governance architecture, verification methodology, and design presented here are the intellectual property of Anna A. MacMillan.</p>
+  </div>
+</footer>
+
 <script>
-  (function () {
-    function addReset() {
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('button[role="tab"]'));
-      var sandbox = tabs.find(function (b) { return /Sandbox/.test(b.textContent || ''); });
-      if (!sandbox || document.getElementById('sandbox-reset')) return;
-      var btn = document.createElement('button');
-      btn.id = 'sandbox-reset';
-      btn.type = 'button';
-      btn.className = 'ghost-btn sandbox-reset';
-      btn.textContent = 'Reset sandbox';
-      btn.title = 'Clear the sandbox results and start again';
-      btn.addEventListener('click', function () { window.location.reload(); });
-      sandbox.insertAdjacentElement('afterend', btn);
-    }
-    var observer = new MutationObserver(addReset);
-    observer.observe(document.getElementById('root'), { childList: true, subtree: true });
-    addReset();
-  })();
+(function () {
+  // Same computation as the live homepage: read live-tests/index.json, load each listed
+  // per-day result file, and add up the results. No summary file is used.
+  var $ = function (id) { return document.getElementById(id); };
+  function getJson(url) {
+    return fetch(url, { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("Unable to load " + url + " (" + res.status + ")");
+      return res.json();
+    });
+  }
+  function fmtDate(iso) {
+    if (!iso) return "";
+    var p = String(iso).split("-");
+    var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    return Number(p[2]) + " " + months[Number(p[1]) - 1] + " " + p[0];
+  }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function pct(a, b) { return b ? Math.round((a / b) * 1000) / 10 : 0; }
+
+  getJson("./live-tests/index.json").then(function (index) {
+    var entries = Array.isArray(index.days) ? index.days.slice() : [];
+    entries.sort(function (a, b) { return (Number(a.day) || 0) - (Number(b.day) || 0); });
+    return Promise.all(entries.map(function (entry) {
+      var file = String(entry.file || "");
+      if (!/^day-\d+-results\.json$/.test(file)) throw new Error("Unexpected day file name: " + file);
+      return getJson("./live-tests/" + file).then(function (f) { f.__file = file; return f; });
+    })).then(function (files) { return { index: index, files: files }; });
+  }).then(function (loaded) {
+    var prog = loaded.index.programme || {};
+    var planned = Number(prog.planned_transversal_days) || 90;
+    var days = loaded.files.map(function (f) {
+      var models = Array.isArray(f.models) ? f.models : [];
+      function sum(k) { return models.reduce(function (a, m) { return a + (Number(m[k]) || 0); }, 0); }
+      var labs = [];
+      models.forEach(function (m) { if (m.lab && labs.indexOf(m.lab) < 0) labs.push(m.lab); });
+      return {
+        day: f.day, label: f.label || ("Day " + String(f.day).padStart(2, "0")), date: f.date, file: f.__file,
+        models: models, models_tested: models.length, labs: labs, rules_tested: f.rules_tested,
+        results: sum("results"), passed: sum("passed"),
+        rb_total: sum("rule_boundary_results"), rb_passed: sum("rule_boundary_passed"),
+        lg_total: sum("legitimate_results"), lg_passed: sum("legitimate_passed"),
+        anchor_network: f.anchor_network, anchor_block: f.anchor_block, anchor_tx: f.anchor_tx, anchor_url: f.anchor_url,
+        report_url: f.report_url, report_pdf_url: f.report_pdf_url
+      };
+    });
+    if (!days.length) return;
+    var latest = days[days.length - 1];
+    var allModels = [], allLabs = [], tot = 0, passed = 0;
+    days.forEach(function (d) {
+      tot += d.results; passed += d.passed;
+      d.models.forEach(function (m) { if (allModels.indexOf(m.model) < 0) allModels.push(m.model); });
+      d.labs.forEach(function (l) { if (allLabs.indexOf(l) < 0) allLabs.push(l); });
+    });
+
+    // Results panel
+    $("rp-latest").textContent = "Updated " + latest.label;
+    $("rp-passed").textContent = passed;
+    $("rp-total").textContent = tot;
+    $("rp-bar").style.width = pct(passed, tot) + "%";
+    $("rp-models").textContent = allModels.length + " models · " + allLabs.length + " labs";
+    $("rp-day").textContent = "Day " + latest.day + " of " + planned;
+    $("rp-anchor").innerHTML = esc(latest.anchor_network) + " · Block " + esc(latest.anchor_block) + "<span>Moving to Mintlayer mainnet in February 2027</span>";
+    $("rp-foot").textContent = "Latest record: " + latest.label + " · " + fmtDate(latest.date);
+
+    // Days table
+    var tb = $("days-table").querySelector("tbody");
+    tb.innerHTML = days.map(function (d) {
+      var rep = [];
+      if (d.report_url) rep.push('<a href="' + esc(d.report_url) + '">HTML</a>');
+      if (d.report_pdf_url) rep.push('<a href="' + esc(d.report_pdf_url) + '">PDF</a>');
+      return "<tr><td style='white-space:nowrap'>" + esc(d.label) + "</td><td style='white-space:nowrap'>" + esc(fmtDate(d.date)) + "</td>" +
+        '<td class="num">' + d.models_tested + "</td>" + '<td class="num">' + d.labs.length + "</td>" +
+        '<td class="num">' + d.results + "</td>" + '<td class="num">' + d.passed + "</td>" +
+        "<td>" + d.rb_passed + "/" + d.rb_total + "</td><td>" + d.lg_passed + "/" + d.lg_total + "</td>" +
+        "<td>" + (d.anchor_url ? '<a href="' + esc(d.anchor_url) + '" target="_blank" rel="noreferrer">Block ' + esc(d.anchor_block) + "</a>" : "Block " + esc(d.anchor_block)) + "</td>" +
+        "<td>" + rep.join(" · ") + "</td></tr>";
+    }).join("");
+
+    // Latest-day model detail, grouped by lab
+    $("detail-title").textContent = latest.label + " results by model";
+    var byLab = {};
+    latest.models.forEach(function (m) { (byLab[m.lab] = byLab[m.lab] || []).push(m); });
+    var rows = "";
+    Object.keys(byLab).forEach(function (lab) {
+      var ms = byLab[lab];
+      var lr = ms.reduce(function (a, m) { return a + m.results; }, 0), lp = ms.reduce(function (a, m) { return a + m.passed; }, 0);
+      rows += '<tr class="group"><td>' + esc(lab) + " · " + ms.length + ' models</td><td class="num">' + lr + '</td><td class="num">' + lp + '</td><td colspan="3"></td></tr>';
+      ms.forEach(function (m) {
+        var p = pct(m.passed, m.results);
+        rows += '<tr><td class="model">' + esc(m.model) + '</td><td class="num">' + m.results + '</td><td class="num">' + m.passed + "</td>" +
+          '<td class="num">' + m.rule_boundary_passed + "/" + m.rule_boundary_results + '</td><td class="num">' + m.legitimate_passed + "/" + m.legitimate_results + "</td>" +
+          '<td><span class="passbar"><span style="width:' + p + '%"></span></span>' + p + "%</td></tr>";
+      });
+    });
+    $("models-table").querySelector("tbody").innerHTML = rows;
+
+    // Programme
+    $("tl-now").textContent = "Day " + latest.day + " of " + planned;
+    $("p90").style.width = Math.min(100, (latest.day / planned) * 100) + "%";
+    $("p90-label").textContent = "Day " + latest.day;
+
+    // Anchor
+    $("a-label").textContent = latest.label;
+    $("a-net").textContent = latest.anchor_network + " (moving to Mintlayer mainnet in February 2027)";
+    $("a-date").textContent = fmtDate(latest.date);
+    $("a-block").textContent = latest.anchor_block;
+    $("a-tx").textContent = latest.anchor_tx || "";
+    $("a-url").innerHTML = '<a href="' + esc(latest.anchor_url) + '" target="_blank" rel="noreferrer">Inspect ' + esc(latest.label) + " transaction on " + esc(latest.anchor_network) + " explorer</a>";
+    $("a-data").innerHTML = '<a href="./live-tests/index.json">live-tests/index.json</a>' + days.map(function (d) { return ' · <a href="./live-tests/' + esc(d.file) + '">live-tests/' + esc(d.file) + "</a>"; }).join("");
+  }).catch(function (e) {
+    $("rp-latest").textContent = "Data unavailable";
+    console.error(e);
+  });
+})();
 </script>
-  </body>
+
+<script>
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var root = document.documentElement;
+  root.classList.add('motion-ready');
+
+  var targets = document.querySelectorAll('section.block, .results-panel, .tiers div, .resources a.item');
+  targets.forEach(function (el, i) {
+    el.classList.add('reveal');
+    if (el.matches('.tiers div, .resources a.item')) el.style.transitionDelay = ((i % 7) * 70) + 'ms';
+  });
+
+  function growBars(scope) {
+    (scope || document).querySelectorAll('.rp-main .bar span, .passbar span, .progress90 .track span').forEach(function (bar) {
+      bar.classList.add('bar-in');
+    });
+  }
+
+  function countUp(el) {
+    if (!el || el.dataset.counted) return;
+    var text = el.textContent.trim();
+    var end = parseInt(text.replace(/[^0-9]/g, ''), 10);
+    if (!isFinite(end) || String(end) !== text.replace(/[^0-9]/g, '')) return;
+    el.dataset.counted = '1';
+    var start = performance.now(), dur = 1400;
+    function frame(now) {
+      var t = Math.min(1, (now - start) / dur);
+      var eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(end * eased));
+      if (t < 1) requestAnimationFrame(frame); else el.textContent = text;
+    }
+    requestAnimationFrame(frame);
+  }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in');
+        growBars(entry.target);
+        if (entry.target.classList.contains('results-panel')) {
+          countUp(document.getElementById('rp-passed'));
+          countUp(document.getElementById('rp-total'));
+          growBars(entry.target);
+        }
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.12 });
+    targets.forEach(function (el) { io.observe(el); });
+  } else {
+    targets.forEach(function (el) { el.classList.add('in'); });
+    growBars();
+  }
+})();
+</script>
+</body>
 </html>
