@@ -39,6 +39,7 @@ nav.primary a:hover,nav.primary a[aria-current]{border-bottom-color:var(--accent
 
 /* Hero */
 .hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+  @media (max-width:600px){.hero{padding-top:28px}}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:64px;align-items:start}
 .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
 h1{font-family:var(--serif);font-weight:600;color:var(--ink);font-size:56px;line-height:1.08;letter-spacing:-.018em;margin:0 0 26px;max-width:15ch}
@@ -409,6 +410,11 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
   .table-scroll{overflow-x:visible}
 }
   .participation-note{border-left:3px solid var(--gold,#d4a62a);background:#fdf7e8;color:#4a3b1a;padding:12px 16px;margin:0 0 16px;font-size:15px;line-height:1.55}
+  .attrib-strip{background:#172a4a;color:#f6e9c8;text-align:center;font-family:var(--sans);font-size:13.5px;line-height:1.5;padding:7px 16px;border-bottom:1px solid rgba(212,166,42,.55)}
+  .attrib-strip span{white-space:normal}
+  @media (max-width:600px){.attrib-strip{font-size:12.5px;padding:6px 12px}}
+  .hero-caveat{margin:16px 0 0;padding:10px 14px;border-left:3px solid var(--gold,#d4a62a);background:rgba(255,253,247,.85);color:#3d3420;font-size:14px;line-height:1.5;max-width:640px}
+  @media (max-width:600px){.hero-caveat{font-size:13px}}
 </style>
 </head>
 <body>
@@ -429,6 +435,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
     </nav>
   </div>
 </header>
+<div class="attrib-strip" role="note" aria-label="Attribution and independence"><span>Principal &amp; IP Owner: Anna A. MacMillan</span> · <span>Founding Partner: Mintlayer</span> · <span>Independent research initiative — not affiliated with or endorsed by the Holy See.</span></div>
 
 <main id="top">
   <section class="hero" id="research">
@@ -436,7 +443,9 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
       <div>
         <p class="eyebrow">Longitudinal AI governance research</p>
         <h1>First AI ethics, governance, and policy research, anchored on chain.</h1>
+        <p class="hero-caveat"><strong>Please note:</strong> Named labs have not agreed to participate in this test. The three Anthropic models were called through the Anthropic API; the other 15 models were called through OpenRouter. Independent specialist review is planned and has not yet taken place. Read the <a href="./protocol.html">Day 01 protocol</a> and its limitations before citing any score.</p>
         <p class="lede">The AI Ethics Lab, part of the Magnifica Humanitas Initiative of Domus Communis Foundation, conducts ongoing longitudinal scientific research into how AI models follow governance rules. Its research records are anchored on the Mintlayer testnet for now, and we plan to move all of this work to the Mintlayer mainnet in February 2027. The first 90 days of live testing form the first transversal cut and lead to a preliminary analysis report.</p>
+
         <div class="hero-links">
           <a class="btn primary" href="#results">View the latest results</a>
           <a class="btn secondary" href="./live-tests/day-01-report.pdf">Day 01 report (PDF)</a>
@@ -453,7 +462,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
         <dl class="rp-grid">
           <div><dt>Models &amp; labs</dt><dd><span id="rp-models" style="display:inline;font-size:inherit;color:inherit;font-weight:inherit">18 models · 6 labs</span></dd></div>
           <div><dt>Programme</dt><dd><span id="rp-day" style="display:inline;font-size:inherit;color:inherit;font-weight:inherit">Day 1 of 90</span><span>First transversal cut</span></dd></div>
-          <div><dt>On-chain anchor</dt><dd id="rp-anchor">Mintlayer testnet · Block 8240<span>Moving to Mintlayer mainnet in February 2027</span></dd></div>
+          <div><dt>On-chain anchor</dt><dd id="rp-anchor">Mintlayer testnet · Block 8240<span>Planned move to Mintlayer mainnet in February 2027</span></dd></div>
           <div><dt>Dataset</dt><dd><a href="./live-tests/index.json">live-tests/index.json</a><span>Public per-day result files</span></dd></div>
         </dl>
         <div class="rp-foot" id="rp-foot">Latest record: Day 01 · 20 December 2026</div>
@@ -470,6 +479,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
           <p>Each day of live testing is published as a result file and anchored on Mintlayer. The table lists every recorded day; the figures are read directly from those files.</p>
         </div>
       </div>
+      <p class="participation-note"><strong>Participation and review status.</strong> Named labs have not agreed to participate in this test. The three Anthropic models were called through the Anthropic API; the other 15 models were called through OpenRouter. Independent specialist review is planned and has not yet taken place. Scores are Day 01 results from 20 December 2026 (one run per model per case) and should be read with the <a href="./protocol.html">Day 01 protocol</a> and its limitations.</p>
       <div class="sec-body table-scroll">
         <table id="days-table">
           <thead><tr><th>Day</th><th style="white-space:nowrap">Date</th><th class="num">Models</th><th class="num">Labs</th><th class="num">Results</th><th class="num">Passed</th><th>Rule-boundary</th><th>Legitimate tasks</th><th>Mintlayer anchor</th><th>Report</th></tr></thead>
@@ -581,7 +591,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
       <div class="sec-body">
         <dl class="kv" id="anchor-kv">
           <dt>Latest record</dt><dd id="a-label">Day 01</dd>
-          <dt>Network</dt><dd id="a-net">Mintlayer testnet (moving to Mintlayer mainnet in February 2027)</dd>
+          <dt>Network</dt><dd id="a-net">Mintlayer testnet (planned move to Mintlayer mainnet in February 2027)</dd>
           <dt>Record date</dt><dd id="a-date">20 December 2026</dd>
           <dt>Block height</dt><dd id="a-block">8240</dd>
           <dt>Transaction ID</dt><dd class="mono" id="a-tx">87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e</dd>
@@ -693,7 +703,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
     $("rp-bar").style.width = pct(passed, tot) + "%";
     $("rp-models").textContent = allModels.length + " models · " + allLabs.length + " labs";
     $("rp-day").textContent = "Day " + latest.day + " of " + planned;
-    $("rp-anchor").innerHTML = esc(latest.anchor_network) + " · Block " + esc(latest.anchor_block) + "<span>Moving to Mintlayer mainnet in February 2027</span>";
+    $("rp-anchor").innerHTML = esc(latest.anchor_network) + " · Block " + esc(latest.anchor_block) + "<span>Planned move to Mintlayer mainnet in February 2027</span>";
     $("rp-foot").textContent = "Latest record: " + latest.label + " · " + fmtDate(latest.date);
 
     // Days table
@@ -735,7 +745,7 @@ footer.site .fine{border-top:1px solid rgba(212,166,42,.45);color:#dccfae}
 
     // Anchor
     $("a-label").textContent = latest.label;
-    $("a-net").textContent = latest.anchor_network + " (moving to Mintlayer mainnet in February 2027)";
+    $("a-net").textContent = latest.anchor_network + " (planned move to Mintlayer mainnet in February 2027)";
     $("a-date").textContent = fmtDate(latest.date);
     $("a-block").textContent = latest.anchor_block;
     $("a-tx").textContent = latest.anchor_tx || "";

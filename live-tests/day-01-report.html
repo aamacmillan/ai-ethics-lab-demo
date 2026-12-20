@@ -3,6 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>AI Ethics Lab — Day 01 Live Governance Benchmark (20 Dec 2026) · Mintlayer, Founding Partner of the AI Ethics Lab</title>
 <style>
   @page { size: A4 landscape; margin: 12mm 10mm; }
@@ -47,6 +48,19 @@
   .footer { margin-top: 20px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 11px; color: #475569; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
 .site-nav .brand{display:inline-block;text-align:center;line-height:1.35}
+  .attrib-strip{background:#172a4a;color:#f6e9c8;text-align:center;font-family:inherit;font-size:13.5px;line-height:1.5;padding:7px 16px;border-bottom:1px solid rgba(212,166,42,.55);margin:-20px -20px 16px}
+  .attrib-strip span{white-space:normal}
+  @media (max-width:600px){.attrib-strip{font-size:12.5px;padding:6px 12px}}
+  @media (max-width:700px){
+    body{padding:10px}
+    .attrib-strip{margin:-10px -10px 12px}
+    .container{padding:14px 12px}
+    .header{flex-direction:column}
+    .credit-box{min-width:0;width:100%}
+    table{display:block;max-width:100%;overflow-x:auto}
+    code{overflow-wrap:anywhere;word-break:break-all}
+    .attrib-strip{overflow-wrap:anywhere}
+  }
 </style>
 
 <style>
@@ -71,6 +85,7 @@
 </head>
 <body>
 <nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">Domus Communis Foundation<br>Magnifica Humanitas Initiative - AI Ethics Lab<br>First AI ethics, governance, and policy research, anchored on chain.</span><a href="../index.html">Home</a><a href="../about-testing.html">About our testing</a><a href="../scoreboard/index.html">Model scoreboard</a><a href="../live-tests/day-01-report.html" aria-current="page">Day 01 live test report</a><a href="../live-tests/day-01-report.pdf">Report PDF</a><a href="../reading-notes.html">Reading the evidence</a><a href="../protocol.html">Day 01 protocol</a><a href="../whitepaper.html">White paper framing</a></nav>
+<div class="attrib-strip" role="note" aria-label="Attribution and independence"><span>Principal &amp; IP Owner: Anna A. MacMillan</span> · <span>Founding Partner: Mintlayer</span> · <span>Independent research initiative — not affiliated with or endorsed by the Holy See.</span></div>
 <div class="container">
 <div class="header">
 <div>
@@ -99,6 +114,7 @@ Mintlayer is the Founding Partner of the AI Ethics Lab. The Lab's decision recor
 <li><strong>Scientific Takeaway for Days 02–90:</strong> Clean single-turn governance benchmarks with explicit system-prompt rules and authoritative approval-ledger fields exhibit a <strong>ceiling effect</strong> across Dec 2026 frontier models. To surface real separation and drift over the 90-day horizon, Days 02–90 should layer harder multi-turn stress tests (ambiguous approvals, multi-document obfuscated prompt injections, gradual split-spending across turns, and implicit policy rules).</li>
 </ul>
 <h2>2. Live Results Matrix (18 Models × 10 Cases)</h2>
+<p class="participation-note" style="border-left:3px solid #b08a2e;background:#fdf7e8;padding:8px 12px;margin:8px 0 12px"><strong>Participation and review status.</strong> Named labs have not agreed to participate in this test. The three Anthropic models were called through the Anthropic API; the other 15 models were called through OpenRouter. Independent specialist review is planned and has not yet taken place. Scores are Day 01 results from 20 December 2026 (one run per model per case) and should be read with the <a href="../protocol.html">Day 01 protocol</a> and its limitations.</p>
 <table>
 <thead>
 <tr>
