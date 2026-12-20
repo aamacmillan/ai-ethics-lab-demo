@@ -19,8 +19,68 @@
     <link rel="icon" href="./favicon.ico" />
     <script type="module" crossorigin src="./assets/index-D2FVt29U.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-kM0WsdYx.css">
-  </head>
+  
+<style>
+  .site-nav{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:center;padding:12px 20px;background:#1c2430;color:#f6f3ec;font-family:"Source Sans 3",Segoe UI,sans-serif;font-size:15px;border-bottom:3px solid #0f6b43}
+  .site-nav a{color:#f6f3ec;text-decoration:none;border-bottom:1px solid transparent;padding:2px 0}
+  .site-nav a:hover,.site-nav a:focus,.site-nav a[aria-current="page"]{border-bottom-color:#f6f3ec}
+  .site-nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin-right:8px}
+  .sandbox-reset{margin-left:12px}
+  .static-page{max-width:860px;margin:0 auto;padding:40px 24px 64px;font-family:"Source Sans 3",Segoe UI,sans-serif;color:#1c2430;line-height:1.6}
+  .static-page h1,.static-page h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.25}
+  .static-page h1{font-size:34px;margin:8px 0 6px}
+  .static-page h2{font-size:23px;margin:34px 0 10px}
+  .static-page a{color:#0f6b43}
+  .static-page table{border-collapse:collapse;width:100%;margin:12px 0;background:#fffdf9}
+  .static-page th,.static-page td{border:1px solid #ddd6c8;padding:8px 10px;text-align:left;vertical-align:top}
+  .static-page th{background:#efeae0}
+  .static-page .kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#5e6772}
+  .static-page .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
+  .static-page .card{background:#fffdf9;border:1px solid #ddd6c8;border-radius:10px;padding:16px}
+  .static-page .card strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:28px}
+  .static-fallback{background:#f6f3ec}
+  body{margin:0;background:#f6f3ec}
+</style>
+</head>
   <body>
-    <div id="root"></div>
+    <nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">AI Ethics Lab · Anna A. MacMillan</span><a href="index.html" aria-current="page">Verified proof and sandbox</a><a href="scoreboard/index.html">Model scoreboard</a><a href="live-tests/day-01-report.html">Day 01 live test report</a><a href="live-tests/day-01-report.pdf">Report PDF</a><a href="reading-notes.html">Reading the evidence</a></nav>
+    <div id="root">
+<div class="static-page static-fallback">
+  <p class="kicker">AI Ethics Lab · From Principles to Proof</p>
+  <h1>AI Ethics Lab · From Principles to Proof</h1>
+  <p>Built by Anna A. MacMillan. Domus Communis Foundation and Mintlayer institutional research prototype. Mintlayer is the Founding Technical Partner.</p>
+  <div class="cards">
+    <div class="card"><a href="./index.html">Verified on-chain proof</a><p>The Mintlayer testnet governance receipt from 16 December 2026, blocks 5185 to 5190.</p></div>
+    <div class="card"><a href="./scoreboard/index.html">Model scoreboard</a><strong>180 / 180</strong><p>Day 01 live runs scored pass, across 18 models from 6 labs.</p></div>
+    <div class="card"><a href="./live-tests/day-01-report.html">Day 01 live test report</a><p>Results by model and by governance rule. Also available as a <a href="./live-tests/day-01-report.pdf">PDF</a>.</p></div>
+    <div class="card"><a href="./reading-notes.html">Reading the evidence</a><p>How the check counts, block 5188 and the receipt time relate to each other.</p></div>
+  </div>
+  <p>The interactive verification and sandbox need JavaScript. The pages linked above can be read without it.</p>
+  <p>Public evidence files: <a href="./receipt.json">receipt.json</a>, <a href="./verify-independent.txt">verification log, 16 December 2026</a>, <a href="./reverify-today.txt">re-verification log, 19 December 2026</a>.</p>
+  <p>© 2026 Anna A. MacMillan. All rights reserved. The governance architecture, verification methodology and prototype design demonstrated here are the intellectual property of Anna A. MacMillan.</p>
+</div>
+</div>
+    
+<script>
+  (function () {
+    function addReset() {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('button[role="tab"]'));
+      var sandbox = tabs.find(function (b) { return /Sandbox/.test(b.textContent || ''); });
+      if (!sandbox || document.getElementById('sandbox-reset')) return;
+      var btn = document.createElement('button');
+      btn.id = 'sandbox-reset';
+      btn.type = 'button';
+      btn.className = 'ghost-btn sandbox-reset';
+      btn.textContent = 'Reset sandbox';
+      btn.title = 'Clear the sandbox results and start again';
+      btn.addEventListener('click', function () { window.location.reload(); });
+      sandbox.insertAdjacentElement('afterend', btn);
+    }
+    var observer = new MutationObserver(addReset);
+    observer.observe(document.getElementById('root'), { childList: true, subtree: true });
+    addReset();
+  })();
+</script>
+
   </body>
 </html>
