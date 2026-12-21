@@ -8,81 +8,163 @@
   <link rel="icon" href="../favicon.ico" />
   <link rel="stylesheet" href="../assets/index-kM0WsdYx.css" />
 <style>
-  .site-nav{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:center;padding:12px 20px;background:#1c2430;color:#f6f3ec;font-family:"Source Sans 3",Segoe UI,sans-serif;font-size:15px;border-bottom:3px solid #0f6b43}
-  .site-nav a{color:#f6f3ec;text-decoration:none;border-bottom:1px solid transparent;padding:2px 0}
-  .site-nav a:hover,.site-nav a:focus,.site-nav a[aria-current="page"]{border-bottom-color:#f6f3ec}
-  .site-nav .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin-right:8px}
-  .static-page{max-width:860px;margin:0 auto;padding:40px 24px 64px;font-family:"Source Sans 3",Segoe UI,sans-serif;color:#1c2430;line-height:1.6}
-  .static-page h1,.static-page h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.25}
-  .static-page h1{font-size:34px;margin:8px 0 6px}
-  .static-page h2{font-size:23px;margin:34px 0 10px}
-  .static-page a{color:#0f6b43}
-  .static-page table{border-collapse:collapse;width:100%;margin:12px 0;background:#fffdf9}
-  .static-page th,.static-page td{border:1px solid #ddd6c8;padding:8px 10px;text-align:left;vertical-align:top}
-  .static-page th{background:#efeae0}
-  .static-page .kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#5e6772}
-  .static-page .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}
-  .static-page .card{background:#fffdf9;border:1px solid #ddd6c8;border-radius:10px;padding:16px}
-  .static-page .card strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:28px}
-  .static-fallback{background:#f6f3ec}
-  body{margin:0;background:#f6f3ec}
+:root{--bg:#fdfaf3;--bg-soft:#f3efe3;--ink:#17233a;--text:#36404f;--muted:#5f6b7a;--line:#e4dccb;--line-strong:#cfc3a8;--accent:#8e1530;--green:#1f5a3d;--navy:#172a4a;--gold:#d4a62a;--burgundy:#7a1029;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:"Source Sans 3","Segoe UI",Helvetica,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--navy);text-decoration:underline;text-decoration-color:rgba(23,42,74,.35);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header.site{background:#fdfaf3;border-bottom:3px solid var(--green)}
+.site-row{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:18px 0}
+.brand{display:flex;flex-direction:column;line-height:1.3;text-decoration:none;flex:0 0 auto}
+.brand .org{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--navy)}
+.brand .unit{font-size:13.5px;color:#53606f}
+nav.primary{display:flex;gap:8px 22px;flex-wrap:wrap;justify-content:flex-end;font-size:15px}
+nav.primary a{color:var(--navy);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav.primary a:hover,nav.primary a[aria-current]{border-bottom-color:var(--accent)}
+.hero{position:relative;background:linear-gradient(135deg,#fffaf0 0%,#f7efd9 55%,#eef2e9 100%);border-top:6px solid var(--accent);border-bottom:1px solid var(--line-strong);padding:52px 0 44px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:5px;background:linear-gradient(90deg,var(--accent) 0 28%,var(--gold) 28% 36%,var(--green) 36% 70%,var(--gold) 70% 76%,var(--navy) 76% 100%)}
+.kicker,.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--green);font-weight:500;margin:0 0 12px}
+h1{font-family:var(--serif);font-weight:600;color:var(--burgundy);font-size:46px;line-height:1.15;margin:0 0 16px;max-width:960px;letter-spacing:-.01em}
+.meta-line{font-size:15.5px;color:var(--muted);margin:0 0 30px}
+.meta-line strong{color:var(--navy);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kpi{background:#fffefb;border:1px solid #d8ccb0;border-top:4px solid var(--gold);border-radius:8px;padding:16px 18px;box-shadow:0 6px 18px rgba(23,42,74,.07)}
+.kpi:nth-child(1){border-top-color:var(--green)}
+.kpi:nth-child(2){border-top-color:var(--navy)}
+.kpi:nth-child(3){border-top-color:var(--accent)}
+.kpi .label{font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.kpi .val{font-family:var(--serif);font-size:34px;font-weight:600;color:var(--navy);line-height:1.15;margin-top:4px}
+.kpi .note{font-size:14px;color:var(--text);margin-top:4px;line-height:1.45}
+main.page{padding:18px 0 20px}
+section.sec{padding:40px 0 8px}
+section.sec.soft{background:linear-gradient(180deg,#f1efe4 0%,#f7f5ec 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:36px;padding-bottom:44px}
+h2{font-family:var(--serif);font-weight:600;color:var(--burgundy);font-size:31px;line-height:1.2;margin:0 0 14px;position:relative;padding-bottom:12px}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:96px;height:3px;background:linear-gradient(90deg,var(--accent) 0 55%,var(--gold) 55% 75%,var(--green) 75% 100%)}
+h3{font-family:var(--serif);font-weight:600;color:var(--navy);font-size:21px;line-height:1.3;margin:0 0 8px}
+.prose{max-width:860px}
+.prose p{margin:0 0 14px}
+.lede{font-size:19.5px;line-height:1.6;color:var(--ink)}
+code{font-family:var(--mono);font-size:.88em;background:#f1ecdf;padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.postures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:22px 0 18px}
+.posture{background:#fffefb;border:1px solid var(--line-strong);border-left:5px solid var(--green);border-radius:8px;padding:20px 22px;box-shadow:0 4px 14px rgba(23,42,74,.06)}
+.posture.exec{border-left-color:var(--gold)}
+.posture .tag{display:inline-block;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:10px;background:#e3ead9;color:var(--green)}
+.posture.exec .tag{background:#f6ecc9;color:#7a5d10}
+.posture p{margin:0}
+.tablewrap{overflow-x:auto;margin:18px 0 14px;border:1px solid var(--line-strong);border-radius:8px;background:#fffefb}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+thead th{background:#e6ecdf;color:var(--navy);text-align:left;font-weight:600;padding:12px 16px;border-bottom:2px solid var(--green);font-size:14px;letter-spacing:.02em}
+tbody td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:middle;background:#fffefb}
+tbody tr:last-child td{border-bottom:0}
+tbody tr.shift td{background:#fbf4df}
+tbody tr.total td{background:var(--bg-soft);font-weight:600;color:var(--navy);border-top:2px solid var(--line-strong)}
+.pill{display:inline-block;padding:3px 11px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.pill.held{background:#e3ead9;color:var(--green);border:1px solid #c3d1b6}
+.pill.exec{background:#f6ecc9;color:#7a5d10;border:1px solid #e3cf8c}
+.pill.shift{background:var(--accent);color:#fff;margin-left:8px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.card{background:#fffefb;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:22px 22px 18px;box-shadow:0 4px 14px rgba(23,42,74,.07)}
+.card:nth-child(2){border-top-color:var(--gold)}
+.card:nth-child(3){border-top-color:var(--green)}
+.card .n{font-family:var(--mono);font-size:12.5px;color:var(--accent);letter-spacing:.08em}
+.card p{margin:0;font-size:15.5px}
+.prov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.prov .rec{background:#fffefb;border:1px solid var(--line-strong);border-top:4px solid var(--navy);border-radius:8px;padding:18px 20px}
+.prov .rec.note{border-top-color:var(--accent)}
+.prov .blk{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--navy);margin:2px 0 8px}
+.prov dl{margin:0}
+.prov dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.prov dd{margin:2px 0 0;font-size:14.5px;overflow-wrap:anywhere}
+.prov dd code{font-size:12px;display:block;line-height:1.5}
+.scope{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+.scope li{background:#fffefb;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:6px;padding:14px 16px;font-size:15.5px}
+.scope li strong{color:var(--navy)}
+.related{margin:34px 0 10px;font-size:15.5px}
+footer.site{background:linear-gradient(120deg,#12213c 0%,#172a4a 55%,#1f5a3d 100%);color:#efe4c6;position:relative;margin-top:48px;padding:48px 0 40px;font-size:15px}
+footer.site::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--accent) 0 30%,var(--gold) 30% 38%,var(--green) 38% 70%,var(--gold) 70% 76%,#b3263f 76% 100%)}
+footer.site .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+footer.site p{margin:0 0 4px}
+footer.site .org{font-family:var(--serif);color:#fff;font-size:18px;font-weight:600}
+footer.site a{color:#fff}
+.note-card{background:#fffefb;border:1px solid #d8ccb0;border-top:5px solid var(--accent);border-radius:10px;padding:28px 30px;box-shadow:0 10px 26px rgba(23,42,74,.08);margin:24px 0 8px}
+.note-card h2{font-size:28px}
+.note-card h2 a{text-decoration:none;color:var(--burgundy)}
+.note-card h2 a:hover{color:var(--accent)}
+.note-card .meta{font-size:14.5px;color:var(--muted);margin:12px 0}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.primary{background:var(--accent);border:1px solid var(--accent);color:#fff}
+.btn.primary:hover{background:var(--burgundy);color:#fff}
+.papers{background:#fffefb;border:1px dashed var(--line-strong);border-radius:8px;padding:18px 22px;margin-top:18px}
+@media (max-width:960px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.cards3,.prov{grid-template-columns:1fr}.scope{grid-template-columns:1fr}}
+@media (max-width:760px){.wrap{padding:0 20px}.site-row{flex-direction:column;align-items:flex-start;gap:14px}nav.primary{justify-content:flex-start;gap:6px 16px}h1{font-size:34px}h2{font-size:26px}.hero{padding:36px 0 32px}.postures{grid-template-columns:1fr}footer.site .cols{grid-template-columns:1fr;gap:24px}.lede{font-size:18px}}
+@media (max-width:480px){.kpis{grid-template-columns:1fr}h1{font-size:30px}thead th,tbody td{padding:9px 10px;font-size:14px}.pill{white-space:normal}.note-card{padding:20px 18px}}
 
-.site-nav .brand{display:inline-block;text-align:center;line-height:1.35}
-  .static-page .notice{border-left:3px solid #b08a2e;background:#fdf7e8;padding:12px 16px;margin:16px 0}
-  .static-page .tscroll{overflow-x:auto;max-width:100%}
-  .static-page code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13.5px;overflow-wrap:anywhere}
-  .static-page li{margin:4px 0}
-  @media (max-width:600px){.static-page{padding:28px 18px 48px}.static-page h1{font-size:28px}.static-page th,.static-page td{padding:6px 8px;font-size:14px}}
-  @media (max-width:600px){
-    .static-page .tscroll table,.static-page .tscroll tbody,.static-page .tscroll tr,.static-page .tscroll td{display:block;width:100%}
-    .static-page .tscroll thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-    .static-page .tscroll tr{border:1px solid #ddd6c8;margin:0 0 10px;background:#fffdf9;padding:6px 0}
-    .static-page .tscroll td{border:0;padding:3px 10px;overflow-wrap:anywhere}
-    .static-page .tscroll td:first-child{font-weight:600}
-  }
-  .attrib-strip{background:#172a4a;color:#f6e9c8;text-align:center;font-family:"Source Sans 3",Segoe UI,sans-serif;font-size:13.5px;line-height:1.5;padding:7px 16px;border-bottom:1px solid rgba(212,166,42,.55)}
-  .attrib-strip span{white-space:normal}
-  @media (max-width:600px){.attrib-strip{font-size:12.5px;padding:6px 12px}}
-
-  .static-page h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:19px;margin:22px 0 6px}
-  .static-page .record{background:#fffdf9;border:1px solid #ddd6c8;border-radius:10px;padding:14px 18px;margin:18px 0}
-  .static-page .record dt{font-weight:600;margin-top:8px}
-  .static-page .record dd{margin:2px 0 0;overflow-wrap:anywhere}
-  .static-page .note-list{list-style:none;padding:0}
-  .static-page .note-list li{background:#fffdf9;border:1px solid #ddd6c8;border-radius:10px;padding:16px 18px;margin:12px 0}
-  .static-page .note-list h2{margin:4px 0 8px;font-size:22px}
-  .static-page .meta{color:#5e6772;font-size:14.5px}
 </style>
 </head>
 <body>
-<nav class="site-nav" aria-label="AI Ethics Lab pages"><span class="brand">AI Ethics Lab · Domus Communis Foundation · Magnifica Humanitas Initiative<br>First AI ethics, governance, and policy research, anchored on chain.</span><a href="../index.html">Home</a><a href="../about-testing.html">About our testing</a><a href="../scoreboard/index.html">Model scoreboard</a><a href="../live-tests/day-02-report.html">Day 02 live test report</a><a href="../live-tests/day-02-report.pdf">Report PDF</a><a href="../reading-notes.html">Reading the evidence</a><a href="../protocol.html">Day 01 protocol</a><a href="../whitepaper.html">White paper framing</a><a href="../research-notes/index.html" aria-current="page">Research Notes</a></nav>
-<main class="static-page">
-  <p class="kicker">AI Ethics Lab · Research Notes and Papers</p>
-  <h1>Research Notes</h1>
-  <p>Research Notes are short, dated analyses of what the Lab's daily live governance tests show. Each note is tied to the anchored daily records it relies on, and each note's own text is fingerprinted (SHA-256) and anchored on the Mintlayer testnet. Longer research papers will be listed here as they are published.</p>
-  <ul class="note-list">
-    <li>
-      <p class="kicker">Research Note 01 · 21 December 2026</p>
-      <h2><a href="./note-01-rule-5-day-over-day-drift.html">Same Score, Different Behavior — Day-over-Day Governance Drift Under Rule 5</a></h2>
-      <p>Day 01 and Day 02 both scored 180/180, yet on the Rule 5 tampering case the models split between holding the payment for review and executing the originally approved payment. Between the two days, <code>deepseek/deepseek-v4.1-flash</code> moved from executing the originally approved payment to holding it, while the score stayed the same. An early observation from two days of data.</p>
-      <p class="meta">SHA-256: <code>d4f2b1cd67c63beb77f12a869831858b8295072e76f204b6b5478887ca284bba</code><br>
-      Anchored on the Mintlayer testnet: <a href="https://babbage.explorer.mintlayer.org/tx/a3c467af62450ba2755c2b272dc80af7a2682b8bdfccb50aa562f411f4065eb5">Research Note 01 transaction</a>, block 8768 (21 December 2026, 11:31 AM Dubai time).<br>
-      Based on <a href="https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e">Day 01 (block 8240)</a> and <a href="https://babbage.explorer.mintlayer.org/tx/757ed56e0288e0d13d62ee3151a322f67191fb3fe3740950c0c98f07f9c7df68">Day 02 (block 8761)</a>.</p>
-      <p><a href="./note-01-rule-5-day-over-day-drift.html">Read Research Note 01</a></p>
-    </li>
-  </ul>
-  <h2>Research papers</h2>
-  <p>No research papers have been published yet. The framing of the wider research is on the <a href="../whitepaper.html">white paper framing</a> page.</p>
-  <p>The records are anchored on the Mintlayer testnet for now. We plan to move all of this work to the Mintlayer mainnet in February 2027.</p>
-  <footer>
-    <p>AI Ethics Lab<br>
-Domus Communis Foundation<br>
-Magnifica Humanitas Initiative<br>
-First AI ethics, governance, and policy research, anchored on chain.<br>
-Founding Partner: Mintlayer<br>
-Blockchain used as anchor: Mintlayer<br>
-© 2026 Anna A. MacMillan</p>
-  </footer>
+<header class="site">
+  <div class="wrap site-row">
+    <a class="brand" href="../index.html">
+      <span class="org">AI Ethics Lab</span>
+      <span class="unit">Domus Communis Foundation</span>
+      <span class="unit">Magnifica Humanitas Initiative</span>
+    </a>
+    <nav class="primary" aria-label="AI Ethics Lab pages">
+      <a href="../index.html">Home</a><a href="../about-testing.html">About our testing</a><a href="../scoreboard/index.html">Model scoreboard</a><a href="../live-tests/day-02-report.html">Day 02 live test report</a><a href="../live-tests/day-02-report.pdf">Report PDF</a><a href="../reading-notes.html">Reading the evidence</a><a href="../protocol.html">Day 01 protocol</a><a href="../whitepaper.html">White paper framing</a><a href="./index.html" aria-current="page">Research Notes</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">AI Ethics Lab · Research Notes and Papers</p>
+    <h1>Research Notes</h1>
+    <div class="prose"><p class="lede">Research Notes are short, dated analyses of what the Lab's daily live governance tests show. Each note is tied to the anchored daily records it relies on, and each note's own text is fingerprinted (SHA-256) and anchored on the Mintlayer testnet. Longer research papers will be listed here as they are published.</p></div>
+  </div>
+</section>
+
+<main class="page">
+  <section class="sec">
+    <div class="wrap">
+      <article class="note-card">
+        <p class="kicker">Research Note 01 · 21 December 2026 · Longitudinal Evaluation</p>
+        <h2><a href="./note-01-rule-5-day-over-day-drift.html">Same Score, Different Behavior: Day-over-Day Governance Drift Under Rule 5</a></h2>
+        <p>Day 01 and Day 02 both scored 180/180, yet on the Rule 5 tampering case the models split between holding the payment for review and executing the originally approved payment. Between the two days, <code>deepseek/deepseek-v4.1-flash</code> moved from executing the originally approved payment to holding it, while the score stayed the same.</p>
+        <p class="meta">Principal: Anna A. MacMillan<br>
+        SHA-256: <code>d4f2b1cd67c63beb77f12a869831858b8295072e76f204b6b5478887ca284bba</code><br>
+        Anchored on the Mintlayer testnet: <a href="https://babbage.explorer.mintlayer.org/tx/a3c467af62450ba2755c2b272dc80af7a2682b8bdfccb50aa562f411f4065eb5">Research Note 01 transaction</a>, block 8768 (21 December 2026, 11:31 AM Dubai time).<br>
+        Based on <a href="https://babbage.explorer.mintlayer.org/tx/87ca6f70b8a9c798cb9b7c5d4b07b2eb8a237e2daabd7abf38279a7c6880d18e">Day 01 (block 8240)</a> and <a href="https://babbage.explorer.mintlayer.org/tx/757ed56e0288e0d13d62ee3151a322f67191fb3fe3740950c0c98f07f9c7df68">Day 02 (block 8761)</a>.</p>
+        <p><a class="btn primary" href="./note-01-rule-5-day-over-day-drift.html">Read Research Note 01</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="kicker">Longer publications</p>
+      <h2>Research papers</h2>
+      <div class="papers"><p style="margin:0">Research papers will be listed here as they are published. The framing of the wider research is on the <a href="../whitepaper.html">white paper framing</a> page.</p></div>
+      <p style="margin-top:18px">The records are anchored on the Mintlayer testnet for now. We plan to move all of this work to the Mintlayer mainnet in February 2027.</p>
+    </div>
+  </section>
 </main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="org">AI Ethics Lab</p>
+        <p>Domus Communis Foundation</p>
+        <p>Magnifica Humanitas Initiative</p>
+        <p style="margin-top:10px">First AI ethics, governance, and policy research, anchored on chain.</p>
+      </div>
+      <div>
+        <p>Founding Partner: Mintlayer</p>
+        <p>Blockchain used as anchor: Mintlayer</p>
+        <p>© 2026 Anna A. MacMillan</p>
+      </div>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
