@@ -1,7 +1,8 @@
 # AI Ethics Lab
 
 **AI Ethics Lab**
-**Magnifica Humanitas Initiative (Domus Communis Foundation)**
+**Domus Communis Foundation**
+**Magnifica Humanitas Initiative**
 *First AI ethics, governance, and policy research, anchored on chain.*
 
 Live demonstration: [aamacmillan.github.io/ai-ethics-lab-demo](https://aamacmillan.github.io/ai-ethics-lab-demo/)
