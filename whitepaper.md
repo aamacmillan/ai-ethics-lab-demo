@@ -1,7 +1,7 @@
 # White Paper 2.0: Framing Section
 
-**Domus Communis Foundation**
-**Magnifica Humanitas Initiative - AI Ethics Lab**
+**AI Ethics Lab**
+**Magnifica Humanitas Initiative (Domus Communis Foundation)**
 First AI ethics, governance, and policy research, anchored on chain.
 
 ---
@@ -70,7 +70,9 @@ The AI Ethics Lab is part of the Magnifica Humanitas Initiative of the Domus Com
 
 ---
 
-Domus Communis Foundation · Magnifica Humanitas Initiative - AI Ethics Lab
+AI Ethics Lab — Magnifica Humanitas Initiative (Domus Communis Foundation)
 First AI ethics, governance, and policy research, anchored on chain.
+Principal: Anna A. MacMillan
+Founding Partner: Mintlayer
 Blockchain used as anchor: Mintlayer
-© 2026 Anna A. MacMillan · Founding Partner: Mintlayer
+© 2026 Anna A. MacMillan
