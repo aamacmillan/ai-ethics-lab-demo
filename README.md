@@ -55,7 +55,6 @@ The first 90 days of live testing will form our first transversal cut and lead t
 
 ---
 
-Principal & IP Owner: Anna A. MacMillan · Founding Partner: Mintlayer · Independent research initiative
 Blockchain used as anchor: Mintlayer
 
-© 2026 Anna A. MacMillan
+© 2026 Anna A. MacMillan · Founding Partner: Mintlayer
