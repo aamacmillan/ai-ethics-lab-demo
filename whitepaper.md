@@ -74,6 +74,5 @@ The AI Ethics Lab is part of the Magnifica Humanitas Initiative of the Domus Com
 AI Ethics Lab · Domus Communis Foundation · Magnifica Humanitas Initiative
 First AI ethics, governance, and policy research, anchored on chain.
 Principal: Anna A. MacMillan
-Founding Partner: Mintlayer
-Blockchain used as anchor: Mintlayer
+Founding Partner & Anchor Infrastructure: [Mintlayer (mintlayer.org)](https://www.mintlayer.org)
 © 2026 Anna A. MacMillan

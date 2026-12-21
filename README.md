@@ -57,7 +57,6 @@ The first 90 days of live testing will form our first transversal cut and lead t
 ---
 
 Principal: Anna A. MacMillan
-Founding Partner: Mintlayer
-Blockchain used as anchor: Mintlayer
+Founding Partner & Anchor Infrastructure: [Mintlayer (mintlayer.org)](https://www.mintlayer.org)
 
 © 2026 Anna A. MacMillan
