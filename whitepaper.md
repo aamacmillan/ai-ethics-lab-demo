@@ -66,13 +66,12 @@ The Lab will examine this as a research question rather than present it as a set
 
 ### Boundary
 
-The AI Ethics Lab is part of the Magnifica Humanitas Initiative of the Domus Communis Foundation. It draws on the moral principles of *Magnifica Humanitas*. It does not claim endorsement of its work or technical architecture by the Vatican or the Holy See.
+The AI Ethics Lab is part of the Magnifica Humanitas Initiative of the Domus Communis Foundation. It draws on the moral principles of *Magnifica Humanitas*.
 
 ---
 
 Domus Communis Foundation · Magnifica Humanitas Initiative - AI Ethics Lab
 First AI ethics, governance, and policy research, anchored on chain.
-Principal and IP owner: Anna A. MacMillan
-Founding Partner of the AI Ethics Lab: Mintlayer
+Principal & IP Owner: Anna A. MacMillan · Founding Partner: Mintlayer · Independent research initiative
 Blockchain used as anchor: Mintlayer
 © 2026 Anna A. MacMillan

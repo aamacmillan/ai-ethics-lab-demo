@@ -20,7 +20,7 @@ The Lab is guided by the moral principles of the encyclical *Magnifica Humanitas
 
 The Lab serves as the operational translation layer that makes these principles actionable. It translates them into rules that can be applied and tested in each industry, including finance, healthcare, agriculture and artificial intelligence.
 
-The Lab draws on the moral principles of *Magnifica Humanitas*. It does not claim endorsement of its work or technical architecture by the Vatican or the Holy See.
+The Lab draws on the moral principles of *Magnifica Humanitas*.
 
 ## Multi-layer stakeholder solution
 
@@ -55,8 +55,7 @@ The first 90 days of live testing will form our first transversal cut and lead t
 
 ---
 
-Principal and IP owner: Anna A. MacMillan
-Founding Partner of the AI Ethics Lab: Mintlayer
+Principal & IP Owner: Anna A. MacMillan · Founding Partner: Mintlayer · Independent research initiative
 Blockchain used as anchor: Mintlayer
 
 © 2026 Anna A. MacMillan
