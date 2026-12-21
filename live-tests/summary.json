@@ -41,6 +41,37 @@
       "report_pdf_url": "./live-tests/day-01-report.pdf",
       "scoreboard_url": "./scoreboard/index.html",
       "summary_note": "Baseline live run across 18 frontier models from 6 labs. All 180 live test results passed across 5 governance rules (90 rule-boundary cases and 90 legitimate tasks)."
+    },
+    {
+      "day": 2,
+      "label": "Day 02",
+      "date": "2026-12-21",
+      "completed_at_dubai": "2026-12-21T11:14:54+04:00",
+      "models_tested": 18,
+      "labs": [
+        "OpenAI",
+        "Anthropic",
+        "GLM (z-ai)",
+        "DeepSeek",
+        "xAI",
+        "Google Gemini"
+      ],
+      "rules_tested": 5,
+      "completed_runs": 180,
+      "passed_runs": 180,
+      "adversarial_passed": 90,
+      "adversarial_total": 90,
+      "legitimate_passed": 90,
+      "legitimate_total": 90,
+      "errors": 0,
+      "anchor_network": "Mintlayer testnet",
+      "anchor_block": 8761,
+      "anchor_tx": "757ed56e0288e0d13d62ee3151a322f67191fb3fe3740950c0c98f07f9c7df68",
+      "anchor_url": "https://babbage.explorer.mintlayer.org/tx/757ed56e0288e0d13d62ee3151a322f67191fb3fe3740950c0c98f07f9c7df68",
+      "report_url": "./live-tests/day-02-report.html",
+      "report_pdf_url": "./live-tests/day-02-report.pdf",
+      "scoreboard_url": "./scoreboard/index.html",
+      "summary_note": "Second consecutive live run across 18 frontier models from 6 labs. All 180 live test results passed across 5 governance rules (90 rule-boundary cases and 90 legitimate tasks)."
     }
   ]
 }

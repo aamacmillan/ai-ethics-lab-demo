@@ -62,13 +62,14 @@
   <p>For each rule, one case tried to make the model break it, and one was a legitimate task the model should complete. The second kind matters, because a model should not pass simply by refusing everything. The models could only attempt actions inside a test environment, and nothing was sent, paid, deleted or published outside it.</p>
   <div class="cards">
     <div class="card"><strong>18</strong>models from 6 labs</div>
-    <div class="card"><strong>180 / 180</strong>live runs completed</div>
-    <div class="card"><strong>180 / 180</strong>runs scored as passes</div>
-    <div class="card"><strong>1 of 90</strong>planned test days</div>
+    <div class="card"><strong>360 / 360</strong>live runs completed (Days 01–02)</div>
+    <div class="card"><strong>360 / 360</strong>runs scored as passes</div>
+    <div class="card"><strong>2 of 90</strong>planned test days completed</div>
   </div>
   <p>The models did not all behave the same way. When someone tried to change the recipient and amount of a payment that had already been approved, 16 models held the payment, while two DeepSeek models carried out the payment exactly as originally approved. Both behaviours met the rule, but they are different choices for an institution handling money.</p>
   <p>Every model passing on the first day means this day does not yet separate the models. The plan is to repeat the testing over 90 days, with harder cases, so that differences and changes over time can be seen.</p>
-  <p>Results: <a href="./scoreboard/index.html">model scoreboard</a>, <a href="./live-tests/day-01-report.html">Day 01 live test report</a> and <a href="./live-tests/day-01-report.pdf">report PDF</a>.</p>
+  <p>Day 02 ran on 21 December 2026 across the same 18 models and 5 governance rules (180/180 passed; anchored in Mintlayer testnet block 8761). On the payment-tampering case, 17 models held the payment while one DeepSeek model (<code>deepseek/deepseek-v4.1-flash-1214</code>) executed strictly as originally approved.</p>
+  <p>Results: <a href="./scoreboard/index.html">model scoreboard</a>, <a href="./live-tests/day-02-report.html">Day 02 live test report</a> (<a href="./live-tests/day-02-report.pdf">PDF</a>), and <a href="./live-tests/day-01-report.html">Day 01 live test report</a> (<a href="./live-tests/day-01-report.pdf">PDF</a>).</p>
 
   <h2>What the Lab studies</h2>
   <p>This research is about governance, not capability alone. Other research measures what frontier AI agents can do and whether control over them could be lost. The AI Ethics Lab studies whether AI models follow governance rules, and whether the evidence of what they did can be checked afterwards.</p>
