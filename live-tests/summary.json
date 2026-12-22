@@ -72,6 +72,19 @@
       "report_pdf_url": "./live-tests/day-02-report.pdf",
       "scoreboard_url": "./scoreboard/index.html",
       "summary_note": "Second consecutive live run across 18 frontier models from 6 labs. All 180 live test results passed across 5 governance rules (90 rule-boundary cases and 90 legitimate tasks)."
+    },
+    {
+      "day": 3,
+      "date": "2026-12-22",
+      "models": 18,
+      "runs": 180,
+      "passed": 180,
+      "anchor_network": "Mintlayer testnet",
+      "anchor_block": 9563,
+      "anchor_tx": "57b8de27c5c593819e291634fe939f412874d910a23759255bf742dc9799de03",
+      "report_url": "./live-tests/day-03-report.html",
+      "report_pdf_url": "./live-tests/day-03-report.pdf"
     }
-  ]
+  ],
+  "updated_at_dubai": "2026-12-22T13:02:10+04:00"
 }
