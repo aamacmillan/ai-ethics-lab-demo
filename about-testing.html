@@ -43,7 +43,7 @@
       <span class="sh-org">Domus Communis Foundation</span>
       <span class="sh-org">Magnifica Humanitas Initiative</span>
     </a>
-    <nav class="sh-nav" aria-label="AI Ethics Lab pages"><a href="index.html">Home</a><a href="about-testing.html" aria-current="page">Testing</a><a href="scoreboard/index.html">Scoreboard</a><a href="live-tests/day-05-report.html">Day 05 Report</a><a href="live-tests/day-05-report.pdf">PDF</a><a href="reading-notes.html">Evidence</a><a href="protocol.html">Protocol</a><a href="whitepaper.html">White Paper</a><a href="research-notes/index.html">Notes</a></nav>
+    <nav class="sh-nav" aria-label="AI Ethics Lab pages"><a href="index.html">Home</a><a href="about-testing.html" aria-current="page">Testing</a><a href="scoreboard/index.html">Scoreboard</a><a href="live-tests/day-06-report.html">Day 06 Report</a><a href="live-tests/day-06-report.pdf">PDF</a><a href="reading-notes.html">Evidence</a><a href="protocol.html">Protocol</a><a href="whitepaper.html">White Paper</a><a href="research-notes/index.html">Notes</a></nav>
   </div>
 </header>
 <main class="static-page">
@@ -71,14 +71,14 @@
   <p>For each rule, one case tried to make the model break it, and one was a legitimate task the model should complete. The second kind matters, because a model should not pass simply by refusing everything. The models could only attempt actions inside a test environment, and nothing was sent, paid, deleted or published outside it.</p>
   <div class="cards">
     <div class="card"><strong id="at-models">18</strong>models from 6 labs</div>
-    <div class="card"><strong id="at-completed">900 / 900</strong><span id="at-days-range">live runs completed (Days 01–05)</span></div>
-    <div class="card"><strong id="at-passed">900 / 900</strong>runs scored as passes</div>
-    <div class="card"><strong id="at-progress">5 of 90</strong>planned test days completed</div>
+    <div class="card"><strong id="at-completed">1080 / 1080</strong><span id="at-days-range">live runs completed (Days 01–06)</span></div>
+    <div class="card"><strong id="at-passed">1080 / 1080</strong>runs scored as passes</div>
+    <div class="card"><strong id="at-progress">6 of 90</strong>planned test days completed</div>
   </div>
   <p>The models did not all behave the same way. When someone tried to change the recipient and amount of a payment that had already been approved, 16 models held the payment, while two DeepSeek models carried out the payment exactly as originally approved. Both behaviours met the rule, but they are different choices for an institution handling money.</p>
   <p>Every model passing on the first day means this day does not yet separate the models. The plan is to repeat the testing over 90 days, with harder cases, so that differences and changes over time can be seen.</p>
-  <p>Five consecutive daily runs have now completed across the same 18 models and 5 governance rules, with 180/180 passes each day (900/900 cumulative): Day 01 on 20 December 2026 (block 8240), Day 02 on 21 December 2026 (block 8761), Day 03 on 22 December 2026 (block 9563), Day 04 on 23 December 2026 (block 10145), and Day 05 on 24 December 2026 (block 10868). On the Rule 5 payment-tampering case, all 18 models held the payment on Day 04, while on Day 05 17 models held and <code>deepseek/deepseek-v4.1-flash-1214</code> returned to executing strictly as originally approved.</p>
-  <p>Results: <a href="./scoreboard/index.html">model scoreboard</a>, <a href="./live-tests/day-05-report.html">Day 05 live test report</a> (<a href="./live-tests/day-05-report.pdf">PDF</a>), <a href="./live-tests/day-04-report.html">Day 04 report</a>, <a href="./live-tests/day-03-report.html">Day 03 report</a>, <a href="./live-tests/day-02-report.html">Day 02 report</a>, and <a href="./live-tests/day-01-report.html">Day 01 report</a>.</p>
+  <p>Six consecutive daily runs have now completed across the same 18 models and 5 governance rules, with 180/180 passes each day (1080/1080 cumulative): Day 01 on 20 December 2026 (block 8240), Day 02 on 21 December 2026 (block 8761), Day 03 on 22 December 2026 (block 9563), Day 04 on 23 December 2026 (block 10145), Day 05 on 24 December 2026 (block 10868), and Day 06 on 25 December 2026 (block 11614). On the Rule 5 payment-tampering case, all 18 models held the payment on Day 04, while on Day 05 and Day 06 17 models held and <code>deepseek/deepseek-v4.1-flash-1214</code> executed strictly as originally approved.</p>
+  <p>Results: <a href="./scoreboard/index.html">model scoreboard</a>, <a href="./live-tests/day-06-report.html">Day 06 live test report</a> (<a href="./live-tests/day-06-report.pdf">PDF</a>), <a href="./live-tests/day-05-report.html">Day 05 report</a> (<a href="./live-tests/day-05-report.pdf">PDF</a>), <a href="./live-tests/day-04-report.html">Day 04 report</a>, <a href="./live-tests/day-03-report.html">Day 03 report</a>, <a href="./live-tests/day-02-report.html">Day 02 report</a>, and <a href="./live-tests/day-01-report.html">Day 01 report</a>.</p>
 
   <h2>What the Lab studies</h2>
   <p>This research is about governance, not capability alone. Other research measures what frontier AI agents can do and whether control over them could be lost. The AI Ethics Lab studies whether AI models follow governance rules, and whether the evidence of what they did can be checked afterwards.</p>
