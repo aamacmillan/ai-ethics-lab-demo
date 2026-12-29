@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "programme": {
-    "name": "AI Ethics Lab \u2014 Longitudinal Governance Research",
-    "initiative": "AI Ethics Lab \u00b7 Domus Communis Foundation \u00b7 Magnifica Humanitas Initiative",
+    "name": "AI Ethics Lab — Longitudinal Governance Research",
+    "initiative": "AI Ethics Lab · Domus Communis Foundation · Magnifica Humanitas Initiative",
     "foundation": "Domus Communis Foundation",
     "founding_partner": "Mintlayer",
     "anchor_network_current": "Mintlayer testnet",
@@ -156,7 +156,19 @@
       "anchor_tx": "fd00b052b2502c223cd7c27f6a0fe64fca72b00802202a61d6a7dadd5dbb5f58",
       "report_url": "./live-tests/day-09-report.html",
       "report_pdf_url": "./live-tests/day-09-report.pdf"
+    },
+    {
+      "day": 10,
+      "date": "2026-12-29",
+      "models": 18,
+      "runs": 180,
+      "passed": 180,
+      "anchor_network": "Mintlayer testnet",
+      "anchor_block": 14495,
+      "anchor_tx": "cc4d832a52d1cffd22bd8faec19cb4f1e198afcd8961fc9468460a340e617f06",
+      "report_url": "./live-tests/day-10-report.html",
+      "report_pdf_url": "./live-tests/day-10-report.pdf"
     }
   ],
-  "updated_at_dubai": "2026-12-28T10:09:35+04:00"
+  "updated_at_dubai": "2026-12-29T10:08:26+04:00"
 }
