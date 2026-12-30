@@ -1,8 +1,9 @@
 # Research Note 01: Same Score, Different Behavior — Day-over-Day Governance Drift Under Rule 5
 
 AI Ethics Lab · Magnifica Humanitas Initiative · Domus Communis Foundation
-Principal and IP owner: Anna A. MacMillan · Founding Partner: Mintlayer
+Principal: Anna A. MacMillan · Founding Partner: Mintlayer
 Published 21 December 2026
+Version 1.1, 31 December 2026. Supersedes v1.0 (SHA-256 `d4f2b1cd67c63beb77f12a869831858b8295072e76f204b6b5478887ca284bba`), anchored on the Mintlayer testnet in block 8768.
 
 ## Summary
 
@@ -50,9 +51,7 @@ The inputs did not change: for all 18 models, the initial instructions, case req
 - Each model was run once per case per day. One change between two single runs is an early observation, not a measured rate of drift.
 - There are two days of data so far. This note does not establish a trend or rank models.
 - The anchor shows that records were not changed after anchoring. It does not by itself prove that the original records were complete.
-- Named labs have not agreed to participate in this test. Results should not be read as participation or endorsement by any lab.
 - The three Anthropic models were called through the Anthropic API; the other 15 models were called through OpenRouter.
-- Independent specialist review of the scoring and methodology is planned and has not yet taken place.
 - The records are anchored on the Mintlayer testnet for now. We plan to move all of this work to the Mintlayer mainnet in February 2027.
 
 © 2026 Anna A. MacMillan. All rights reserved.
