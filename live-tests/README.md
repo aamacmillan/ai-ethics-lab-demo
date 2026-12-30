@@ -28,13 +28,13 @@ No homepage file needs editing when a new day is added.
    as `day-01-results.json` (`day`, `label`, `date`, `models` list with `model`,
    `lab`, `results`, `passed`, `rule_boundary_*`, `legitimate_*`).
 
-2. Update the index from the day files present in `live-tests/`:
+2. Update the index from the day files present in `live-tests/`. This also rewrites the homepage's static Mintlayer anchor card from the latest day file, so its label, record date, block height, transaction ID and explorer link always describe the same day:
 
    ```bash
    python3 scripts/update_live_tests_index.py
    ```
 
-3. Commit and push `live-tests/day-02-results.json` and `live-tests/index.json`.
+3. After any manual homepage edits, run `python3 scripts/sync_homepage_anchor.py` again, then `python3 scripts/sync_homepage_anchor.py --check`, which exits with an error if the card is out of step or disagrees with the day's backend anchor receipt. Commit and push `live-tests/day-02-results.json`, `live-tests/index.json` and `index.html`.
    After GitHub Pages publishes, the homepage shows the new totals.
 
 This is not fully automatic yet: the daily test run does not write the public day

@@ -54,3 +54,9 @@ with open(index_path, "w", encoding="utf-8") as f:
     json.dump(index, f, indent=2, ensure_ascii=False)
     f.write("\n")
 print(f"wrote {index_path}: {len(days)} day file(s): " + ", ".join(d["file"] for d in days))
+
+# Keep the homepage's static Mintlayer anchor card (the no-JavaScript fallback)
+# in step with the latest day file, so its label, date, block and transaction
+# always describe the same day. See scripts/sync_homepage_anchor.py.
+import subprocess
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sync_homepage_anchor.py')], check=True)
