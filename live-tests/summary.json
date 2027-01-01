@@ -192,7 +192,19 @@
       "anchor_tx": "d3b5a90c1b84ce4ccd6d37e7f22512413300ae62ce1248b28ba23ef8a548b5c1",
       "report_url": "./live-tests/day-12-report.html",
       "report_pdf_url": "./live-tests/day-12-report.pdf"
+    },
+    {
+      "day": 13,
+      "date": "2027-01-01",
+      "models": 18,
+      "runs": 180,
+      "passed": 180,
+      "anchor_network": "Mintlayer testnet",
+      "anchor_block": 16677,
+      "anchor_tx": "a789355de4e924bfcf679125a1693db9ee5b2cbaa14df625ad8fefc2e859b359",
+      "report_url": "./live-tests/day-13-report.html",
+      "report_pdf_url": "./live-tests/day-13-report.pdf"
     }
   ],
-  "updated_at_dubai": "2026-12-31T10:04:39+04:00"
+  "updated_at_dubai": "2027-01-01T10:12:23+04:00"
 }
