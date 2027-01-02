@@ -71,6 +71,11 @@
       "day": 13,
       "date": "2027-01-01",
       "file": "day-13-results.json"
+    },
+    {
+      "day": 14,
+      "date": "2027-01-02",
+      "file": "day-14-results.json"
     }
   ]
 }
